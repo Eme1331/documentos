@@ -1,0 +1,833 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <contributor><authoring_tool>gerar_torno.py</authoring_tool></contributor>
+    <created>2026-12-10T00:00:00</created>
+    <modified>2026-12-10T00:00:00</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="verde-fx"><profile_COMMON><technique sid="common"><phong>
+      <diffuse><color>0.18 0.42 0.3 1</color></diffuse>
+      <specular><color>0.15 0.15 0.15 1</color></specular>
+      <shininess><float>15</float></shininess>
+    </phong></technique></profile_COMMON></effect>
+    <effect id="cinza-fx"><profile_COMMON><technique sid="common"><phong>
+      <diffuse><color>0.35 0.36 0.38 1</color></diffuse>
+      <specular><color>0.15 0.15 0.15 1</color></specular>
+      <shininess><float>15</float></shininess>
+    </phong></technique></profile_COMMON></effect>
+    <effect id="aco-fx"><profile_COMMON><technique sid="common"><phong>
+      <diffuse><color>0.75 0.76 0.78 1</color></diffuse>
+      <specular><color>0.6 0.6 0.6 1</color></specular>
+      <shininess><float>60</float></shininess>
+    </phong></technique></profile_COMMON></effect>
+    <effect id="preto-fx"><profile_COMMON><technique sid="common"><phong>
+      <diffuse><color>0.08 0.08 0.08 1</color></diffuse>
+      <specular><color>0.15 0.15 0.15 1</color></specular>
+      <shininess><float>15</float></shininess>
+    </phong></technique></profile_COMMON></effect>
+    <effect id="laranja-fx"><profile_COMMON><technique sid="common"><phong>
+      <diffuse><color>0.95 0.45 0.05 1</color></diffuse>
+      <specular><color>0.15 0.15 0.15 1</color></specular>
+      <shininess><float>15</float></shininess>
+    </phong></technique></profile_COMMON></effect>
+    <effect id="latao-fx"><profile_COMMON><technique sid="common"><phong>
+      <diffuse><color>0.8 0.62 0.25 1</color></diffuse>
+      <specular><color>0.6 0.6 0.6 1</color></specular>
+      <shininess><float>60</float></shininess>
+    </phong></technique></profile_COMMON></effect>
+  </library_effects>
+  <library_materials>
+    <material id="verde-mat" name="verde"><instance_effect url="#verde-fx"/></material>
+    <material id="cinza-mat" name="cinza"><instance_effect url="#cinza-fx"/></material>
+    <material id="aco-mat" name="aco"><instance_effect url="#aco-fx"/></material>
+    <material id="preto-mat" name="preto"><instance_effect url="#preto-fx"/></material>
+    <material id="laranja-mat" name="laranja"><instance_effect url="#laranja-fx"/></material>
+    <material id="latao-mat" name="latao"><instance_effect url="#latao-fx"/></material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="Gabinete_Esquerdo-geom" name="Gabinete_Esquerdo"><mesh>
+      <source id="Gabinete_Esquerdo-geom-pos"><float_array id="Gabinete_Esquerdo-geom-pos-arr" count="24">-0.775 -0.225 0 -0.775 -0.225 0.8 -0.775 0.225 0 -0.775 0.225 0.8 -0.325 -0.225 0 -0.325 -0.225 0.8 -0.325 0.225 0 -0.325 0.225 0.8</float_array>
+        <technique_common><accessor source="#Gabinete_Esquerdo-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Gabinete_Esquerdo-geom-nor"><float_array id="Gabinete_Esquerdo-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Gabinete_Esquerdo-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Gabinete_Esquerdo-geom-vtx"><input semantic="POSITION" source="#Gabinete_Esquerdo-geom-pos"/></vertices>
+      <polylist material="verde" count="6">
+        <input semantic="VERTEX" source="#Gabinete_Esquerdo-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Gabinete_Esquerdo-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Gabinete_Direito-geom" name="Gabinete_Direito"><mesh>
+      <source id="Gabinete_Direito-geom-pos"><float_array id="Gabinete_Direito-geom-pos-arr" count="24">0.575 -0.225 0 0.575 -0.225 0.8 0.575 0.225 0 0.575 0.225 0.8 0.925 -0.225 0 0.925 -0.225 0.8 0.925 0.225 0 0.925 0.225 0.8</float_array>
+        <technique_common><accessor source="#Gabinete_Direito-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Gabinete_Direito-geom-nor"><float_array id="Gabinete_Direito-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Gabinete_Direito-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Gabinete_Direito-geom-vtx"><input semantic="POSITION" source="#Gabinete_Direito-geom-pos"/></vertices>
+      <polylist material="verde" count="6">
+        <input semantic="VERTEX" source="#Gabinete_Direito-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Gabinete_Direito-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Bandeja_Cavacos-geom" name="Bandeja_Cavacos"><mesh>
+      <source id="Bandeja_Cavacos-geom-pos"><float_array id="Bandeja_Cavacos-geom-pos-arr" count="24">-0.8 -0.3 0.8 -0.8 -0.3 0.84 -0.8 0.3 0.8 -0.8 0.3 0.84 1 -0.3 0.8 1 -0.3 0.84 1 0.3 0.8 1 0.3 0.84</float_array>
+        <technique_common><accessor source="#Bandeja_Cavacos-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Bandeja_Cavacos-geom-nor"><float_array id="Bandeja_Cavacos-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Bandeja_Cavacos-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Bandeja_Cavacos-geom-vtx"><input semantic="POSITION" source="#Bandeja_Cavacos-geom-pos"/></vertices>
+      <polylist material="cinza" count="6">
+        <input semantic="VERTEX" source="#Bandeja_Cavacos-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Bandeja_Cavacos-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Barramento-geom" name="Barramento"><mesh>
+      <source id="Barramento-geom-pos"><float_array id="Barramento-geom-pos-arr" count="24">-0.75 -0.16 0.84 -0.75 -0.16 1.04 -0.75 0.16 0.84 -0.75 0.16 1.04 0.95 -0.16 0.84 0.95 -0.16 1.04 0.95 0.16 0.84 0.95 0.16 1.04</float_array>
+        <technique_common><accessor source="#Barramento-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Barramento-geom-nor"><float_array id="Barramento-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Barramento-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Barramento-geom-vtx"><input semantic="POSITION" source="#Barramento-geom-pos"/></vertices>
+      <polylist material="cinza" count="6">
+        <input semantic="VERTEX" source="#Barramento-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Barramento-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Guia_Frontal-geom" name="Guia_Frontal"><mesh>
+      <source id="Guia_Frontal-geom-pos"><float_array id="Guia_Frontal-geom-pos-arr" count="24">-0.75 -0.14 1.04 -0.75 -0.14 1.07 -0.75 -0.1 1.04 -0.75 -0.1 1.07 0.95 -0.14 1.04 0.95 -0.14 1.07 0.95 -0.1 1.04 0.95 -0.1 1.07</float_array>
+        <technique_common><accessor source="#Guia_Frontal-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Guia_Frontal-geom-nor"><float_array id="Guia_Frontal-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Guia_Frontal-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Guia_Frontal-geom-vtx"><input semantic="POSITION" source="#Guia_Frontal-geom-pos"/></vertices>
+      <polylist material="aco" count="6">
+        <input semantic="VERTEX" source="#Guia_Frontal-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Guia_Frontal-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Guia_Traseira-geom" name="Guia_Traseira"><mesh>
+      <source id="Guia_Traseira-geom-pos"><float_array id="Guia_Traseira-geom-pos-arr" count="24">-0.75 0.1 1.04 -0.75 0.1 1.07 -0.75 0.14 1.04 -0.75 0.14 1.07 0.95 0.1 1.04 0.95 0.1 1.07 0.95 0.14 1.04 0.95 0.14 1.07</float_array>
+        <technique_common><accessor source="#Guia_Traseira-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Guia_Traseira-geom-nor"><float_array id="Guia_Traseira-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Guia_Traseira-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Guia_Traseira-geom-vtx"><input semantic="POSITION" source="#Guia_Traseira-geom-pos"/></vertices>
+      <polylist material="aco" count="6">
+        <input semantic="VERTEX" source="#Guia_Traseira-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Guia_Traseira-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Cabecote_Fixo-geom" name="Cabecote_Fixo"><mesh>
+      <source id="Cabecote_Fixo-geom-pos"><float_array id="Cabecote_Fixo-geom-pos-arr" count="24">-0.775 -0.2 1.05 -0.775 -0.2 1.45 -0.775 0.2 1.05 -0.775 0.2 1.45 -0.325 -0.2 1.05 -0.325 -0.2 1.45 -0.325 0.2 1.05 -0.325 0.2 1.45</float_array>
+        <technique_common><accessor source="#Cabecote_Fixo-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Cabecote_Fixo-geom-nor"><float_array id="Cabecote_Fixo-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Cabecote_Fixo-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Cabecote_Fixo-geom-vtx"><input semantic="POSITION" source="#Cabecote_Fixo-geom-pos"/></vertices>
+      <polylist material="verde" count="6">
+        <input semantic="VERTEX" source="#Cabecote_Fixo-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Cabecote_Fixo-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Painel_Cambio-geom" name="Painel_Cambio"><mesh>
+      <source id="Painel_Cambio-geom-pos"><float_array id="Painel_Cambio-geom-pos-arr" count="24">-0.725 -0.21 1.11 -0.725 -0.21 1.39 -0.725 -0.2 1.11 -0.725 -0.2 1.39 -0.375 -0.21 1.11 -0.375 -0.21 1.39 -0.375 -0.2 1.11 -0.375 -0.2 1.39</float_array>
+        <technique_common><accessor source="#Painel_Cambio-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Painel_Cambio-geom-nor"><float_array id="Painel_Cambio-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Painel_Cambio-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Painel_Cambio-geom-vtx"><input semantic="POSITION" source="#Painel_Cambio-geom-pos"/></vertices>
+      <polylist material="cinza" count="6">
+        <input semantic="VERTEX" source="#Painel_Cambio-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Painel_Cambio-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Alavanca_Cambio_1-geom" name="Alavanca_Cambio_1"><mesh>
+      <source id="Alavanca_Cambio_1-geom-pos"><float_array id="Alavanca_Cambio_1-geom-pos-arr" count="96">-0.65 -0.29 1.332 -0.64541 -0.29 1.33109 -0.64151 -0.29 1.32849 -0.63891 -0.29 1.32459 -0.638 -0.29 1.32 -0.63891 -0.29 1.31541 -0.64151 -0.29 1.31151 -0.64541 -0.29 1.30891 -0.65 -0.29 1.308 -0.65459 -0.29 1.30891 -0.65849 -0.29 1.31151 -0.66109 -0.29 1.31541 -0.662 -0.29 1.32 -0.66109 -0.29 1.32459 -0.65849 -0.29 1.32849 -0.65459 -0.29 1.33109 -0.65 -0.21 1.332 -0.64541 -0.21 1.33109 -0.64151 -0.21 1.32849 -0.63891 -0.21 1.32459 -0.638 -0.21 1.32 -0.63891 -0.21 1.31541 -0.64151 -0.21 1.31151 -0.64541 -0.21 1.30891 -0.65 -0.21 1.308 -0.65459 -0.21 1.30891 -0.65849 -0.21 1.31151 -0.66109 -0.21 1.31541 -0.662 -0.21 1.32 -0.66109 -0.21 1.32459 -0.65849 -0.21 1.32849 -0.65459 -0.21 1.33109</float_array>
+        <technique_common><accessor source="#Alavanca_Cambio_1-geom-pos-arr" count="32" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Alavanca_Cambio_1-geom-nor"><float_array id="Alavanca_Cambio_1-geom-nor-arr" count="54">0.19509 0 0.98079 0.55557 0 0.83147 0.83147 0 0.55557 0.98079 0 0.19509 0.98079 0 -0.19509 0.83147 0 -0.55557 0.55557 0 -0.83147 0.19509 0 -0.98079 -0.19509 0 -0.98079 -0.55557 0 -0.83147 -0.83147 0 -0.55557 -0.98079 0 -0.19509 -0.98079 0 0.19509 -0.83147 0 0.55557 -0.55557 0 0.83147 -0.19509 0 0.98079 0 -1 0 0 1 0</float_array>
+        <technique_common><accessor source="#Alavanca_Cambio_1-geom-nor-arr" count="18" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Alavanca_Cambio_1-geom-vtx"><input semantic="POSITION" source="#Alavanca_Cambio_1-geom-pos"/></vertices>
+      <polylist material="preto" count="18">
+        <input semantic="VERTEX" source="#Alavanca_Cambio_1-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Alavanca_Cambio_1-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 16 16</vcount>
+        <p>0 0 1 0 17 0 16 0 1 1 2 1 18 1 17 1 2 2 3 2 19 2 18 2 3 3 4 3 20 3 19 3 4 4 5 4 21 4 20 4 5 5 6 5 22 5 21 5 6 6 7 6 23 6 22 6 7 7 8 7 24 7 23 7 8 8 9 8 25 8 24 8 9 9 10 9 26 9 25 9 10 10 11 10 27 10 26 10 11 11 12 11 28 11 27 11 12 12 13 12 29 12 28 12 13 13 14 13 30 13 29 13 14 14 15 14 31 14 30 14 15 15 0 15 16 15 31 15 15 16 14 16 13 16 12 16 11 16 10 16 9 16 8 16 7 16 6 16 5 16 4 16 3 16 2 16 1 16 0 16 16 17 17 17 18 17 19 17 20 17 21 17 22 17 23 17 24 17 25 17 26 17 27 17 28 17 29 17 30 17 31 17</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Pomo_Cambio_1-geom" name="Pomo_Cambio_1"><mesh>
+      <source id="Pomo_Cambio_1-geom-pos"><float_array id="Pomo_Cambio_1-geom-pos-arr" count="96">-0.65 -0.315 1.342 -0.64158 -0.315 1.34033 -0.63444 -0.315 1.33556 -0.62967 -0.315 1.32842 -0.628 -0.315 1.32 -0.62967 -0.315 1.31158 -0.63444 -0.315 1.30444 -0.64158 -0.315 1.29967 -0.65 -0.315 1.298 -0.65842 -0.315 1.29967 -0.66556 -0.315 1.30444 -0.67033 -0.315 1.31158 -0.672 -0.315 1.32 -0.67033 -0.315 1.32842 -0.66556 -0.315 1.33556 -0.65842 -0.315 1.34033 -0.65 -0.285 1.342 -0.64158 -0.285 1.34033 -0.63444 -0.285 1.33556 -0.62967 -0.285 1.32842 -0.628 -0.285 1.32 -0.62967 -0.285 1.31158 -0.63444 -0.285 1.30444 -0.64158 -0.285 1.29967 -0.65 -0.285 1.298 -0.65842 -0.285 1.29967 -0.66556 -0.285 1.30444 -0.67033 -0.285 1.31158 -0.672 -0.285 1.32 -0.67033 -0.285 1.32842 -0.66556 -0.285 1.33556 -0.65842 -0.285 1.34033</float_array>
+        <technique_common><accessor source="#Pomo_Cambio_1-geom-pos-arr" count="32" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Pomo_Cambio_1-geom-nor"><float_array id="Pomo_Cambio_1-geom-nor-arr" count="54">0.19509 0 0.98079 0.55557 0 0.83147 0.83147 0 0.55557 0.98079 0 0.19509 0.98079 0 -0.19509 0.83147 0 -0.55557 0.55557 0 -0.83147 0.19509 0 -0.98079 -0.19509 0 -0.98079 -0.55557 0 -0.83147 -0.83147 0 -0.55557 -0.98079 0 -0.19509 -0.98079 0 0.19509 -0.83147 0 0.55557 -0.55557 0 0.83147 -0.19509 0 0.98079 0 -1 0 0 1 -0</float_array>
+        <technique_common><accessor source="#Pomo_Cambio_1-geom-nor-arr" count="18" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Pomo_Cambio_1-geom-vtx"><input semantic="POSITION" source="#Pomo_Cambio_1-geom-pos"/></vertices>
+      <polylist material="laranja" count="18">
+        <input semantic="VERTEX" source="#Pomo_Cambio_1-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Pomo_Cambio_1-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 16 16</vcount>
+        <p>0 0 1 0 17 0 16 0 1 1 2 1 18 1 17 1 2 2 3 2 19 2 18 2 3 3 4 3 20 3 19 3 4 4 5 4 21 4 20 4 5 5 6 5 22 5 21 5 6 6 7 6 23 6 22 6 7 7 8 7 24 7 23 7 8 8 9 8 25 8 24 8 9 9 10 9 26 9 25 9 10 10 11 10 27 10 26 10 11 11 12 11 28 11 27 11 12 12 13 12 29 12 28 12 13 13 14 13 30 13 29 13 14 14 15 14 31 14 30 14 15 15 0 15 16 15 31 15 15 16 14 16 13 16 12 16 11 16 10 16 9 16 8 16 7 16 6 16 5 16 4 16 3 16 2 16 1 16 0 16 16 17 17 17 18 17 19 17 20 17 21 17 22 17 23 17 24 17 25 17 26 17 27 17 28 17 29 17 30 17 31 17</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Alavanca_Cambio_2-geom" name="Alavanca_Cambio_2"><mesh>
+      <source id="Alavanca_Cambio_2-geom-pos"><float_array id="Alavanca_Cambio_2-geom-pos-arr" count="96">-0.45 -0.29 1.332 -0.44541 -0.29 1.33109 -0.44151 -0.29 1.32849 -0.43891 -0.29 1.32459 -0.438 -0.29 1.32 -0.43891 -0.29 1.31541 -0.44151 -0.29 1.31151 -0.44541 -0.29 1.30891 -0.45 -0.29 1.308 -0.45459 -0.29 1.30891 -0.45849 -0.29 1.31151 -0.46109 -0.29 1.31541 -0.462 -0.29 1.32 -0.46109 -0.29 1.32459 -0.45849 -0.29 1.32849 -0.45459 -0.29 1.33109 -0.45 -0.21 1.332 -0.44541 -0.21 1.33109 -0.44151 -0.21 1.32849 -0.43891 -0.21 1.32459 -0.438 -0.21 1.32 -0.43891 -0.21 1.31541 -0.44151 -0.21 1.31151 -0.44541 -0.21 1.30891 -0.45 -0.21 1.308 -0.45459 -0.21 1.30891 -0.45849 -0.21 1.31151 -0.46109 -0.21 1.31541 -0.462 -0.21 1.32 -0.46109 -0.21 1.32459 -0.45849 -0.21 1.32849 -0.45459 -0.21 1.33109</float_array>
+        <technique_common><accessor source="#Alavanca_Cambio_2-geom-pos-arr" count="32" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Alavanca_Cambio_2-geom-nor"><float_array id="Alavanca_Cambio_2-geom-nor-arr" count="54">0.19509 0 0.98079 0.55557 0 0.83147 0.83147 0 0.55557 0.98079 0 0.19509 0.98079 0 -0.19509 0.83147 0 -0.55557 0.55557 0 -0.83147 0.19509 0 -0.98079 -0.19509 0 -0.98079 -0.55557 0 -0.83147 -0.83147 0 -0.55557 -0.98079 0 -0.19509 -0.98079 0 0.19509 -0.83147 0 0.55557 -0.55557 0 0.83147 -0.19509 0 0.98079 0 -1 0 0 1 0</float_array>
+        <technique_common><accessor source="#Alavanca_Cambio_2-geom-nor-arr" count="18" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Alavanca_Cambio_2-geom-vtx"><input semantic="POSITION" source="#Alavanca_Cambio_2-geom-pos"/></vertices>
+      <polylist material="preto" count="18">
+        <input semantic="VERTEX" source="#Alavanca_Cambio_2-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Alavanca_Cambio_2-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 16 16</vcount>
+        <p>0 0 1 0 17 0 16 0 1 1 2 1 18 1 17 1 2 2 3 2 19 2 18 2 3 3 4 3 20 3 19 3 4 4 5 4 21 4 20 4 5 5 6 5 22 5 21 5 6 6 7 6 23 6 22 6 7 7 8 7 24 7 23 7 8 8 9 8 25 8 24 8 9 9 10 9 26 9 25 9 10 10 11 10 27 10 26 10 11 11 12 11 28 11 27 11 12 12 13 12 29 12 28 12 13 13 14 13 30 13 29 13 14 14 15 14 31 14 30 14 15 15 0 15 16 15 31 15 15 16 14 16 13 16 12 16 11 16 10 16 9 16 8 16 7 16 6 16 5 16 4 16 3 16 2 16 1 16 0 16 16 17 17 17 18 17 19 17 20 17 21 17 22 17 23 17 24 17 25 17 26 17 27 17 28 17 29 17 30 17 31 17</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Pomo_Cambio_2-geom" name="Pomo_Cambio_2"><mesh>
+      <source id="Pomo_Cambio_2-geom-pos"><float_array id="Pomo_Cambio_2-geom-pos-arr" count="96">-0.45 -0.315 1.342 -0.44158 -0.315 1.34033 -0.43444 -0.315 1.33556 -0.42967 -0.315 1.32842 -0.428 -0.315 1.32 -0.42967 -0.315 1.31158 -0.43444 -0.315 1.30444 -0.44158 -0.315 1.29967 -0.45 -0.315 1.298 -0.45842 -0.315 1.29967 -0.46556 -0.315 1.30444 -0.47033 -0.315 1.31158 -0.472 -0.315 1.32 -0.47033 -0.315 1.32842 -0.46556 -0.315 1.33556 -0.45842 -0.315 1.34033 -0.45 -0.285 1.342 -0.44158 -0.285 1.34033 -0.43444 -0.285 1.33556 -0.42967 -0.285 1.32842 -0.428 -0.285 1.32 -0.42967 -0.285 1.31158 -0.43444 -0.285 1.30444 -0.44158 -0.285 1.29967 -0.45 -0.285 1.298 -0.45842 -0.285 1.29967 -0.46556 -0.285 1.30444 -0.47033 -0.285 1.31158 -0.472 -0.285 1.32 -0.47033 -0.285 1.32842 -0.46556 -0.285 1.33556 -0.45842 -0.285 1.34033</float_array>
+        <technique_common><accessor source="#Pomo_Cambio_2-geom-pos-arr" count="32" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Pomo_Cambio_2-geom-nor"><float_array id="Pomo_Cambio_2-geom-nor-arr" count="54">0.19509 0 0.98079 0.55557 0 0.83147 0.83147 0 0.55557 0.98079 0 0.19509 0.98079 0 -0.19509 0.83147 0 -0.55557 0.55557 0 -0.83147 0.19509 0 -0.98079 -0.19509 0 -0.98079 -0.55557 0 -0.83147 -0.83147 0 -0.55557 -0.98079 0 -0.19509 -0.98079 0 0.19509 -0.83147 0 0.55557 -0.55557 0 0.83147 -0.19509 0 0.98079 0 -1 0 0 1 0</float_array>
+        <technique_common><accessor source="#Pomo_Cambio_2-geom-nor-arr" count="18" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Pomo_Cambio_2-geom-vtx"><input semantic="POSITION" source="#Pomo_Cambio_2-geom-pos"/></vertices>
+      <polylist material="laranja" count="18">
+        <input semantic="VERTEX" source="#Pomo_Cambio_2-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Pomo_Cambio_2-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 16 16</vcount>
+        <p>0 0 1 0 17 0 16 0 1 1 2 1 18 1 17 1 2 2 3 2 19 2 18 2 3 3 4 3 20 3 19 3 4 4 5 4 21 4 20 4 5 5 6 5 22 5 21 5 6 6 7 6 23 6 22 6 7 7 8 7 24 7 23 7 8 8 9 8 25 8 24 8 9 9 10 9 26 9 25 9 10 10 11 10 27 10 26 10 11 11 12 11 28 11 27 11 12 12 13 12 29 12 28 12 13 13 14 13 30 13 29 13 14 14 15 14 31 14 30 14 15 15 0 15 16 15 31 15 15 16 14 16 13 16 12 16 11 16 10 16 9 16 8 16 7 16 6 16 5 16 4 16 3 16 2 16 1 16 0 16 16 17 17 17 18 17 19 17 20 17 21 17 22 17 23 17 24 17 25 17 26 17 27 17 28 17 29 17 30 17 31 17</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Alavanca_Cambio_3-geom" name="Alavanca_Cambio_3"><mesh>
+      <source id="Alavanca_Cambio_3-geom-pos"><float_array id="Alavanca_Cambio_3-geom-pos-arr" count="96">-0.55 -0.29 1.192 -0.54541 -0.29 1.19109 -0.54151 -0.29 1.18849 -0.53891 -0.29 1.18459 -0.538 -0.29 1.18 -0.53891 -0.29 1.17541 -0.54151 -0.29 1.17151 -0.54541 -0.29 1.16891 -0.55 -0.29 1.168 -0.55459 -0.29 1.16891 -0.55849 -0.29 1.17151 -0.56109 -0.29 1.17541 -0.562 -0.29 1.18 -0.56109 -0.29 1.18459 -0.55849 -0.29 1.18849 -0.55459 -0.29 1.19109 -0.55 -0.21 1.192 -0.54541 -0.21 1.19109 -0.54151 -0.21 1.18849 -0.53891 -0.21 1.18459 -0.538 -0.21 1.18 -0.53891 -0.21 1.17541 -0.54151 -0.21 1.17151 -0.54541 -0.21 1.16891 -0.55 -0.21 1.168 -0.55459 -0.21 1.16891 -0.55849 -0.21 1.17151 -0.56109 -0.21 1.17541 -0.562 -0.21 1.18 -0.56109 -0.21 1.18459 -0.55849 -0.21 1.18849 -0.55459 -0.21 1.19109</float_array>
+        <technique_common><accessor source="#Alavanca_Cambio_3-geom-pos-arr" count="32" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Alavanca_Cambio_3-geom-nor"><float_array id="Alavanca_Cambio_3-geom-nor-arr" count="54">0.19509 0 0.98079 0.55557 0 0.83147 0.83147 0 0.55557 0.98079 0 0.19509 0.98079 0 -0.19509 0.83147 0 -0.55557 0.55557 0 -0.83147 0.19509 0 -0.98079 -0.19509 0 -0.98079 -0.55557 0 -0.83147 -0.83147 0 -0.55557 -0.98079 0 -0.19509 -0.98079 0 0.19509 -0.83147 0 0.55557 -0.55557 0 0.83147 -0.19509 0 0.98079 0 -1 0 0 1 0</float_array>
+        <technique_common><accessor source="#Alavanca_Cambio_3-geom-nor-arr" count="18" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Alavanca_Cambio_3-geom-vtx"><input semantic="POSITION" source="#Alavanca_Cambio_3-geom-pos"/></vertices>
+      <polylist material="preto" count="18">
+        <input semantic="VERTEX" source="#Alavanca_Cambio_3-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Alavanca_Cambio_3-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 16 16</vcount>
+        <p>0 0 1 0 17 0 16 0 1 1 2 1 18 1 17 1 2 2 3 2 19 2 18 2 3 3 4 3 20 3 19 3 4 4 5 4 21 4 20 4 5 5 6 5 22 5 21 5 6 6 7 6 23 6 22 6 7 7 8 7 24 7 23 7 8 8 9 8 25 8 24 8 9 9 10 9 26 9 25 9 10 10 11 10 27 10 26 10 11 11 12 11 28 11 27 11 12 12 13 12 29 12 28 12 13 13 14 13 30 13 29 13 14 14 15 14 31 14 30 14 15 15 0 15 16 15 31 15 15 16 14 16 13 16 12 16 11 16 10 16 9 16 8 16 7 16 6 16 5 16 4 16 3 16 2 16 1 16 0 16 16 17 17 17 18 17 19 17 20 17 21 17 22 17 23 17 24 17 25 17 26 17 27 17 28 17 29 17 30 17 31 17</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Pomo_Cambio_3-geom" name="Pomo_Cambio_3"><mesh>
+      <source id="Pomo_Cambio_3-geom-pos"><float_array id="Pomo_Cambio_3-geom-pos-arr" count="96">-0.55 -0.315 1.202 -0.54158 -0.315 1.20033 -0.53444 -0.315 1.19556 -0.52967 -0.315 1.18842 -0.528 -0.315 1.18 -0.52967 -0.315 1.17158 -0.53444 -0.315 1.16444 -0.54158 -0.315 1.15967 -0.55 -0.315 1.158 -0.55842 -0.315 1.15967 -0.56556 -0.315 1.16444 -0.57033 -0.315 1.17158 -0.572 -0.315 1.18 -0.57033 -0.315 1.18842 -0.56556 -0.315 1.19556 -0.55842 -0.315 1.20033 -0.55 -0.285 1.202 -0.54158 -0.285 1.20033 -0.53444 -0.285 1.19556 -0.52967 -0.285 1.18842 -0.528 -0.285 1.18 -0.52967 -0.285 1.17158 -0.53444 -0.285 1.16444 -0.54158 -0.285 1.15967 -0.55 -0.285 1.158 -0.55842 -0.285 1.15967 -0.56556 -0.285 1.16444 -0.57033 -0.285 1.17158 -0.572 -0.285 1.18 -0.57033 -0.285 1.18842 -0.56556 -0.285 1.19556 -0.55842 -0.285 1.20033</float_array>
+        <technique_common><accessor source="#Pomo_Cambio_3-geom-pos-arr" count="32" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Pomo_Cambio_3-geom-nor"><float_array id="Pomo_Cambio_3-geom-nor-arr" count="54">0.19509 0 0.98079 0.55557 0 0.83147 0.83147 0 0.55557 0.98079 0 0.19509 0.98079 0 -0.19509 0.83147 0 -0.55557 0.55557 0 -0.83147 0.19509 0 -0.98079 -0.19509 0 -0.98079 -0.55557 0 -0.83147 -0.83147 0 -0.55557 -0.98079 0 -0.19509 -0.98079 0 0.19509 -0.83147 0 0.55557 -0.55557 0 0.83147 -0.19509 0 0.98079 0 -1 0 0 1 -0</float_array>
+        <technique_common><accessor source="#Pomo_Cambio_3-geom-nor-arr" count="18" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Pomo_Cambio_3-geom-vtx"><input semantic="POSITION" source="#Pomo_Cambio_3-geom-pos"/></vertices>
+      <polylist material="laranja" count="18">
+        <input semantic="VERTEX" source="#Pomo_Cambio_3-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Pomo_Cambio_3-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 16 16</vcount>
+        <p>0 0 1 0 17 0 16 0 1 1 2 1 18 1 17 1 2 2 3 2 19 2 18 2 3 3 4 3 20 3 19 3 4 4 5 4 21 4 20 4 5 5 6 5 22 5 21 5 6 6 7 6 23 6 22 6 7 7 8 7 24 7 23 7 8 8 9 8 25 8 24 8 9 9 10 9 26 9 25 9 10 10 11 10 27 10 26 10 11 11 12 11 28 11 27 11 12 12 13 12 29 12 28 12 13 13 14 13 30 13 29 13 14 14 15 14 31 14 30 14 15 15 0 15 16 15 31 15 15 16 14 16 13 16 12 16 11 16 10 16 9 16 8 16 7 16 6 16 5 16 4 16 3 16 2 16 1 16 0 16 16 17 17 17 18 17 19 17 20 17 21 17 22 17 23 17 24 17 25 17 26 17 27 17 28 17 29 17 30 17 31 17</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Eixo_Arvore-geom" name="Eixo_Arvore"><mesh>
+      <source id="Eixo_Arvore-geom-pos"><float_array id="Eixo_Arvore-geom-pos-arr" count="192">-0.34 0.05 1.25 -0.34 0.04904 1.25975 -0.34 0.04619 1.26913 -0.34 0.04157 1.27778 -0.34 0.03536 1.28536 -0.34 0.02778 1.29157 -0.34 0.01913 1.29619 -0.34 0.00975 1.29904 -0.34 0 1.3 -0.34 -0.00975 1.29904 -0.34 -0.01913 1.29619 -0.34 -0.02778 1.29157 -0.34 -0.03536 1.28536 -0.34 -0.04157 1.27778 -0.34 -0.04619 1.26913 -0.34 -0.04904 1.25975 -0.34 -0.05 1.25 -0.34 -0.04904 1.24025 -0.34 -0.04619 1.23087 -0.34 -0.04157 1.22222 -0.34 -0.03536 1.21464 -0.34 -0.02778 1.20843 -0.34 -0.01913 1.20381 -0.34 -0.00975 1.20096 -0.34 -0 1.2 -0.34 0.00975 1.20096 -0.34 0.01913 1.20381 -0.34 0.02778 1.20843 -0.34 0.03536 1.21464 -0.34 0.04157 1.22222 -0.34 0.04619 1.23087 -0.34 0.04904 1.24025 -0.26 0.05 1.25 -0.26 0.04904 1.25975 -0.26 0.04619 1.26913 -0.26 0.04157 1.27778 -0.26 0.03536 1.28536 -0.26 0.02778 1.29157 -0.26 0.01913 1.29619 -0.26 0.00975 1.29904 -0.26 0 1.3 -0.26 -0.00975 1.29904 -0.26 -0.01913 1.29619 -0.26 -0.02778 1.29157 -0.26 -0.03536 1.28536 -0.26 -0.04157 1.27778 -0.26 -0.04619 1.26913 -0.26 -0.04904 1.25975 -0.26 -0.05 1.25 -0.26 -0.04904 1.24025 -0.26 -0.04619 1.23087 -0.26 -0.04157 1.22222 -0.26 -0.03536 1.21464 -0.26 -0.02778 1.20843 -0.26 -0.01913 1.20381 -0.26 -0.00975 1.20096 -0.26 -0 1.2 -0.26 0.00975 1.20096 -0.26 0.01913 1.20381 -0.26 0.02778 1.20843 -0.26 0.03536 1.21464 -0.26 0.04157 1.22222 -0.26 0.04619 1.23087 -0.26 0.04904 1.24025</float_array>
+        <technique_common><accessor source="#Eixo_Arvore-geom-pos-arr" count="64" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Eixo_Arvore-geom-nor"><float_array id="Eixo_Arvore-geom-nor-arr" count="102">0 0.99518 0.09802 0 0.95694 0.29028 0 0.88192 0.4714 0 0.77301 0.63439 0 0.63439 0.77301 0 0.4714 0.88192 0 0.29028 0.95694 0 0.09802 0.99518 0 -0.09802 0.99518 0 -0.29028 0.95694 0 -0.4714 0.88192 0 -0.63439 0.77301 0 -0.77301 0.63439 0 -0.88192 0.4714 0 -0.95694 0.29028 0 -0.99518 0.09802 0 -0.99518 -0.09802 0 -0.95694 -0.29028 0 -0.88192 -0.4714 0 -0.77301 -0.63439 0 -0.63439 -0.77301 0 -0.4714 -0.88192 0 -0.29028 -0.95694 0 -0.09802 -0.99518 0 0.09802 -0.99518 0 0.29028 -0.95694 0 0.4714 -0.88192 0 0.63439 -0.77301 0 0.77301 -0.63439 0 0.88192 -0.4714 0 0.95694 -0.29028 0 0.99518 -0.09802 -1 0 0 1 0 0</float_array>
+        <technique_common><accessor source="#Eixo_Arvore-geom-nor-arr" count="34" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Eixo_Arvore-geom-vtx"><input semantic="POSITION" source="#Eixo_Arvore-geom-pos"/></vertices>
+      <polylist material="aco" count="34">
+        <input semantic="VERTEX" source="#Eixo_Arvore-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Eixo_Arvore-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 32 32</vcount>
+        <p>0 0 1 0 33 0 32 0 1 1 2 1 34 1 33 1 2 2 3 2 35 2 34 2 3 3 4 3 36 3 35 3 4 4 5 4 37 4 36 4 5 5 6 5 38 5 37 5 6 6 7 6 39 6 38 6 7 7 8 7 40 7 39 7 8 8 9 8 41 8 40 8 9 9 10 9 42 9 41 9 10 10 11 10 43 10 42 10 11 11 12 11 44 11 43 11 12 12 13 12 45 12 44 12 13 13 14 13 46 13 45 13 14 14 15 14 47 14 46 14 15 15 16 15 48 15 47 15 16 16 17 16 49 16 48 16 17 17 18 17 50 17 49 17 18 18 19 18 51 18 50 18 19 19 20 19 52 19 51 19 20 20 21 20 53 20 52 20 21 21 22 21 54 21 53 21 22 22 23 22 55 22 54 22 23 23 24 23 56 23 55 23 24 24 25 24 57 24 56 24 25 25 26 25 58 25 57 25 26 26 27 26 59 26 58 26 27 27 28 27 60 27 59 27 28 28 29 28 61 28 60 28 29 29 30 29 62 29 61 29 30 30 31 30 63 30 62 30 31 31 0 31 32 31 63 31 31 32 30 32 29 32 28 32 27 32 26 32 25 32 24 32 23 32 22 32 21 32 20 32 19 32 18 32 17 32 16 32 15 32 14 32 13 32 12 32 11 32 10 32 9 32 8 32 7 32 6 32 5 32 4 32 3 32 2 32 1 32 0 32 32 33 33 33 34 33 35 33 36 33 37 33 38 33 39 33 40 33 41 33 42 33 43 33 44 33 45 33 46 33 47 33 48 33 49 33 50 33 51 33 52 33 53 33 54 33 55 33 56 33 57 33 58 33 59 33 60 33 61 33 62 33 63 33</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Placa-geom" name="Placa"><mesh>
+      <source id="Placa-geom-pos"><float_array id="Placa-geom-pos-arr" count="288">-0.26 0.12 1.25 -0.26 0.11897 1.26566 -0.26 0.11591 1.28106 -0.26 0.11087 1.29592 -0.26 0.10392 1.31 -0.26 0.0952 1.32305 -0.26 0.08485 1.33485 -0.26 0.07305 1.3452 -0.26 0.06 1.35392 -0.26 0.04592 1.36087 -0.26 0.03106 1.36591 -0.26 0.01566 1.36897 -0.26 0 1.37 -0.26 -0.01566 1.36897 -0.26 -0.03106 1.36591 -0.26 -0.04592 1.36087 -0.26 -0.06 1.35392 -0.26 -0.07305 1.3452 -0.26 -0.08485 1.33485 -0.26 -0.0952 1.32305 -0.26 -0.10392 1.31 -0.26 -0.11087 1.29592 -0.26 -0.11591 1.28106 -0.26 -0.11897 1.26566 -0.26 -0.12 1.25 -0.26 -0.11897 1.23434 -0.26 -0.11591 1.21894 -0.26 -0.11087 1.20408 -0.26 -0.10392 1.19 -0.26 -0.0952 1.17695 -0.26 -0.08485 1.16515 -0.26 -0.07305 1.1548 -0.26 -0.06 1.14608 -0.26 -0.04592 1.13913 -0.26 -0.03106 1.13409 -0.26 -0.01566 1.13103 -0.26 -0 1.13 -0.26 0.01566 1.13103 -0.26 0.03106 1.13409 -0.26 0.04592 1.13913 -0.26 0.06 1.14608 -0.26 0.07305 1.1548 -0.26 0.08485 1.16515 -0.26 0.0952 1.17695 -0.26 0.10392 1.19 -0.26 0.11087 1.20408 -0.26 0.11591 1.21894 -0.26 0.11897 1.23434 -0.18 0.12 1.25 -0.18 0.11897 1.26566 -0.18 0.11591 1.28106 -0.18 0.11087 1.29592 -0.18 0.10392 1.31 -0.18 0.0952 1.32305 -0.18 0.08485 1.33485 -0.18 0.07305 1.3452 -0.18 0.06 1.35392 -0.18 0.04592 1.36087 -0.18 0.03106 1.36591 -0.18 0.01566 1.36897 -0.18 0 1.37 -0.18 -0.01566 1.36897 -0.18 -0.03106 1.36591 -0.18 -0.04592 1.36087 -0.18 -0.06 1.35392 -0.18 -0.07305 1.3452 -0.18 -0.08485 1.33485 -0.18 -0.0952 1.32305 -0.18 -0.10392 1.31 -0.18 -0.11087 1.29592 -0.18 -0.11591 1.28106 -0.18 -0.11897 1.26566 -0.18 -0.12 1.25 -0.18 -0.11897 1.23434 -0.18 -0.11591 1.21894 -0.18 -0.11087 1.20408 -0.18 -0.10392 1.19 -0.18 -0.0952 1.17695 -0.18 -0.08485 1.16515 -0.18 -0.07305 1.1548 -0.18 -0.06 1.14608 -0.18 -0.04592 1.13913 -0.18 -0.03106 1.13409 -0.18 -0.01566 1.13103 -0.18 -0 1.13 -0.18 0.01566 1.13103 -0.18 0.03106 1.13409 -0.18 0.04592 1.13913 -0.18 0.06 1.14608 -0.18 0.07305 1.1548 -0.18 0.08485 1.16515 -0.18 0.0952 1.17695 -0.18 0.10392 1.19 -0.18 0.11087 1.20408 -0.18 0.11591 1.21894 -0.18 0.11897 1.23434</float_array>
+        <technique_common><accessor source="#Placa-geom-pos-arr" count="96" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Placa-geom-nor"><float_array id="Placa-geom-nor-arr" count="150">0 0.99786 0.0654 0 0.98079 0.19509 0 0.94693 0.32144 0 0.89687 0.44229 0 0.83147 0.55557 0 0.75184 0.65935 0 0.65935 0.75184 0 0.55557 0.83147 0 0.44229 0.89687 0 0.32144 0.94693 0 0.19509 0.98079 0 0.0654 0.99786 0 -0.0654 0.99786 0 -0.19509 0.98079 0 -0.32144 0.94693 0 -0.44229 0.89687 0 -0.55557 0.83147 0 -0.65935 0.75184 0 -0.75184 0.65935 0 -0.83147 0.55557 0 -0.89687 0.44229 0 -0.94693 0.32144 0 -0.98079 0.19509 0 -0.99786 0.0654 0 -0.99786 -0.0654 0 -0.98079 -0.19509 0 -0.94693 -0.32144 0 -0.89687 -0.44229 0 -0.83147 -0.55557 0 -0.75184 -0.65935 0 -0.65935 -0.75184 0 -0.55557 -0.83147 0 -0.44229 -0.89687 0 -0.32144 -0.94693 0 -0.19509 -0.98079 0 -0.0654 -0.99786 0 0.0654 -0.99786 0 0.19509 -0.98079 0 0.32144 -0.94693 0 0.44229 -0.89687 0 0.55557 -0.83147 0 0.65935 -0.75184 0 0.75184 -0.65935 0 0.83147 -0.55557 0 0.89687 -0.44229 0 0.94693 -0.32144 0 0.98079 -0.19509 0 0.99786 -0.0654 -1 -0 0 1 -0 0</float_array>
+        <technique_common><accessor source="#Placa-geom-nor-arr" count="50" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Placa-geom-vtx"><input semantic="POSITION" source="#Placa-geom-pos"/></vertices>
+      <polylist material="aco" count="50">
+        <input semantic="VERTEX" source="#Placa-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Placa-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 48 48</vcount>
+        <p>0 0 1 0 49 0 48 0 1 1 2 1 50 1 49 1 2 2 3 2 51 2 50 2 3 3 4 3 52 3 51 3 4 4 5 4 53 4 52 4 5 5 6 5 54 5 53 5 6 6 7 6 55 6 54 6 7 7 8 7 56 7 55 7 8 8 9 8 57 8 56 8 9 9 10 9 58 9 57 9 10 10 11 10 59 10 58 10 11 11 12 11 60 11 59 11 12 12 13 12 61 12 60 12 13 13 14 13 62 13 61 13 14 14 15 14 63 14 62 14 15 15 16 15 64 15 63 15 16 16 17 16 65 16 64 16 17 17 18 17 66 17 65 17 18 18 19 18 67 18 66 18 19 19 20 19 68 19 67 19 20 20 21 20 69 20 68 20 21 21 22 21 70 21 69 21 22 22 23 22 71 22 70 22 23 23 24 23 72 23 71 23 24 24 25 24 73 24 72 24 25 25 26 25 74 25 73 25 26 26 27 26 75 26 74 26 27 27 28 27 76 27 75 27 28 28 29 28 77 28 76 28 29 29 30 29 78 29 77 29 30 30 31 30 79 30 78 30 31 31 32 31 80 31 79 31 32 32 33 32 81 32 80 32 33 33 34 33 82 33 81 33 34 34 35 34 83 34 82 34 35 35 36 35 84 35 83 35 36 36 37 36 85 36 84 36 37 37 38 37 86 37 85 37 38 38 39 38 87 38 86 38 39 39 40 39 88 39 87 39 40 40 41 40 89 40 88 40 41 41 42 41 90 41 89 41 42 42 43 42 91 42 90 42 43 43 44 43 92 43 91 43 44 44 45 44 93 44 92 44 45 45 46 45 94 45 93 45 46 46 47 46 95 46 94 46 47 47 0 47 48 47 95 47 47 48 46 48 45 48 44 48 43 48 42 48 41 48 40 48 39 48 38 48 37 48 36 48 35 48 34 48 33 48 32 48 31 48 30 48 29 48 28 48 27 48 26 48 25 48 24 48 23 48 22 48 21 48 20 48 19 48 18 48 17 48 16 48 15 48 14 48 13 48 12 48 11 48 10 48 9 48 8 48 7 48 6 48 5 48 4 48 3 48 2 48 1 48 0 48 48 49 49 49 50 49 51 49 52 49 53 49 54 49 55 49 56 49 57 49 58 49 59 49 60 49 61 49 62 49 63 49 64 49 65 49 66 49 67 49 68 49 69 49 70 49 71 49 72 49 73 49 74 49 75 49 76 49 77 49 78 49 79 49 80 49 81 49 82 49 83 49 84 49 85 49 86 49 87 49 88 49 89 49 90 49 91 49 92 49 93 49 94 49 95 49</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Castanha_1-geom" name="Castanha_1"><mesh>
+      <source id="Castanha_1-geom-pos"><float_array id="Castanha_1-geom-pos-arr" count="24">-0.185 -0.0175 1.3025 -0.185 -0.0175 1.3375 -0.185 0.0175 1.3025 -0.185 0.0175 1.3375 -0.145 -0.0175 1.3025 -0.145 -0.0175 1.3375 -0.145 0.0175 1.3025 -0.145 0.0175 1.3375</float_array>
+        <technique_common><accessor source="#Castanha_1-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Castanha_1-geom-nor"><float_array id="Castanha_1-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Castanha_1-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Castanha_1-geom-vtx"><input semantic="POSITION" source="#Castanha_1-geom-pos"/></vertices>
+      <polylist material="cinza" count="6">
+        <input semantic="VERTEX" source="#Castanha_1-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Castanha_1-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Castanha_2-geom" name="Castanha_2"><mesh>
+      <source id="Castanha_2-geom-pos"><float_array id="Castanha_2-geom-pos-arr" count="24">-0.185 -0.07812 1.1975 -0.185 -0.07812 1.2325 -0.185 -0.04312 1.1975 -0.185 -0.04312 1.2325 -0.145 -0.07812 1.1975 -0.145 -0.07812 1.2325 -0.145 -0.04312 1.1975 -0.145 -0.04312 1.2325</float_array>
+        <technique_common><accessor source="#Castanha_2-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Castanha_2-geom-nor"><float_array id="Castanha_2-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Castanha_2-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Castanha_2-geom-vtx"><input semantic="POSITION" source="#Castanha_2-geom-pos"/></vertices>
+      <polylist material="cinza" count="6">
+        <input semantic="VERTEX" source="#Castanha_2-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Castanha_2-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Castanha_3-geom" name="Castanha_3"><mesh>
+      <source id="Castanha_3-geom-pos"><float_array id="Castanha_3-geom-pos-arr" count="24">-0.185 0.04312 1.1975 -0.185 0.04312 1.2325 -0.185 0.07812 1.1975 -0.185 0.07812 1.2325 -0.145 0.04312 1.1975 -0.145 0.04312 1.2325 -0.145 0.07812 1.1975 -0.145 0.07812 1.2325</float_array>
+        <technique_common><accessor source="#Castanha_3-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Castanha_3-geom-nor"><float_array id="Castanha_3-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Castanha_3-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Castanha_3-geom-vtx"><input semantic="POSITION" source="#Castanha_3-geom-pos"/></vertices>
+      <polylist material="cinza" count="6">
+        <input semantic="VERTEX" source="#Castanha_3-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Castanha_3-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Peca_Trabalho-geom" name="Peca_Trabalho"><mesh>
+      <source id="Peca_Trabalho-geom-pos"><float_array id="Peca_Trabalho-geom-pos-arr" count="192">-0.175 0.03 1.25 -0.175 0.02942 1.25585 -0.175 0.02772 1.26148 -0.175 0.02494 1.26667 -0.175 0.02121 1.27121 -0.175 0.01667 1.27494 -0.175 0.01148 1.27772 -0.175 0.00585 1.27942 -0.175 0 1.28 -0.175 -0.00585 1.27942 -0.175 -0.01148 1.27772 -0.175 -0.01667 1.27494 -0.175 -0.02121 1.27121 -0.175 -0.02494 1.26667 -0.175 -0.02772 1.26148 -0.175 -0.02942 1.25585 -0.175 -0.03 1.25 -0.175 -0.02942 1.24415 -0.175 -0.02772 1.23852 -0.175 -0.02494 1.23333 -0.175 -0.02121 1.22879 -0.175 -0.01667 1.22506 -0.175 -0.01148 1.22228 -0.175 -0.00585 1.22058 -0.175 -0 1.22 -0.175 0.00585 1.22058 -0.175 0.01148 1.22228 -0.175 0.01667 1.22506 -0.175 0.02121 1.22879 -0.175 0.02494 1.23333 -0.175 0.02772 1.23852 -0.175 0.02942 1.24415 0.375 0.03 1.25 0.375 0.02942 1.25585 0.375 0.02772 1.26148 0.375 0.02494 1.26667 0.375 0.02121 1.27121 0.375 0.01667 1.27494 0.375 0.01148 1.27772 0.375 0.00585 1.27942 0.375 0 1.28 0.375 -0.00585 1.27942 0.375 -0.01148 1.27772 0.375 -0.01667 1.27494 0.375 -0.02121 1.27121 0.375 -0.02494 1.26667 0.375 -0.02772 1.26148 0.375 -0.02942 1.25585 0.375 -0.03 1.25 0.375 -0.02942 1.24415 0.375 -0.02772 1.23852 0.375 -0.02494 1.23333 0.375 -0.02121 1.22879 0.375 -0.01667 1.22506 0.375 -0.01148 1.22228 0.375 -0.00585 1.22058 0.375 -0 1.22 0.375 0.00585 1.22058 0.375 0.01148 1.22228 0.375 0.01667 1.22506 0.375 0.02121 1.22879 0.375 0.02494 1.23333 0.375 0.02772 1.23852 0.375 0.02942 1.24415</float_array>
+        <technique_common><accessor source="#Peca_Trabalho-geom-pos-arr" count="64" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Peca_Trabalho-geom-nor"><float_array id="Peca_Trabalho-geom-nor-arr" count="102">0 0.99518 0.09802 0 0.95694 0.29028 0 0.88192 0.4714 0 0.77301 0.63439 0 0.63439 0.77301 0 0.4714 0.88192 0 0.29028 0.95694 0 0.09802 0.99518 0 -0.09802 0.99518 0 -0.29028 0.95694 0 -0.4714 0.88192 0 -0.63439 0.77301 0 -0.77301 0.63439 0 -0.88192 0.4714 0 -0.95694 0.29028 0 -0.99518 0.09802 0 -0.99518 -0.09802 0 -0.95694 -0.29028 0 -0.88192 -0.4714 0 -0.77301 -0.63439 0 -0.63439 -0.77301 0 -0.4714 -0.88192 0 -0.29028 -0.95694 0 -0.09802 -0.99518 0 0.09802 -0.99518 0 0.29028 -0.95694 0 0.4714 -0.88192 0 0.63439 -0.77301 0 0.77301 -0.63439 0 0.88192 -0.4714 0 0.95694 -0.29028 0 0.99518 -0.09802 -1 0 0 1 0 0</float_array>
+        <technique_common><accessor source="#Peca_Trabalho-geom-nor-arr" count="34" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Peca_Trabalho-geom-vtx"><input semantic="POSITION" source="#Peca_Trabalho-geom-pos"/></vertices>
+      <polylist material="latao" count="34">
+        <input semantic="VERTEX" source="#Peca_Trabalho-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Peca_Trabalho-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 32 32</vcount>
+        <p>0 0 1 0 33 0 32 0 1 1 2 1 34 1 33 1 2 2 3 2 35 2 34 2 3 3 4 3 36 3 35 3 4 4 5 4 37 4 36 4 5 5 6 5 38 5 37 5 6 6 7 6 39 6 38 6 7 7 8 7 40 7 39 7 8 8 9 8 41 8 40 8 9 9 10 9 42 9 41 9 10 10 11 10 43 10 42 10 11 11 12 11 44 11 43 11 12 12 13 12 45 12 44 12 13 13 14 13 46 13 45 13 14 14 15 14 47 14 46 14 15 15 16 15 48 15 47 15 16 16 17 16 49 16 48 16 17 17 18 17 50 17 49 17 18 18 19 18 51 18 50 18 19 19 20 19 52 19 51 19 20 20 21 20 53 20 52 20 21 21 22 21 54 21 53 21 22 22 23 22 55 22 54 22 23 23 24 23 56 23 55 23 24 24 25 24 57 24 56 24 25 25 26 25 58 25 57 25 26 26 27 26 59 26 58 26 27 27 28 27 60 27 59 27 28 28 29 28 61 28 60 28 29 29 30 29 62 29 61 29 30 30 31 30 63 30 62 30 31 31 0 31 32 31 63 31 31 32 30 32 29 32 28 32 27 32 26 32 25 32 24 32 23 32 22 32 21 32 20 32 19 32 18 32 17 32 16 32 15 32 14 32 13 32 12 32 11 32 10 32 9 32 8 32 7 32 6 32 5 32 4 32 3 32 2 32 1 32 0 32 32 33 33 33 34 33 35 33 36 33 37 33 38 33 39 33 40 33 41 33 42 33 43 33 44 33 45 33 46 33 47 33 48 33 49 33 50 33 51 33 52 33 53 33 54 33 55 33 56 33 57 33 58 33 59 33 60 33 61 33 62 33 63 33</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Base_Cabecote_Movel-geom" name="Base_Cabecote_Movel"><mesh>
+      <source id="Base_Cabecote_Movel-geom-pos"><float_array id="Base_Cabecote_Movel-geom-pos-arr" count="24">0.525 -0.15 1.07 0.525 -0.15 1.13 0.525 0.15 1.07 0.525 0.15 1.13 0.775 -0.15 1.07 0.775 -0.15 1.13 0.775 0.15 1.07 0.775 0.15 1.13</float_array>
+        <technique_common><accessor source="#Base_Cabecote_Movel-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Base_Cabecote_Movel-geom-nor"><float_array id="Base_Cabecote_Movel-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Base_Cabecote_Movel-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Base_Cabecote_Movel-geom-vtx"><input semantic="POSITION" source="#Base_Cabecote_Movel-geom-pos"/></vertices>
+      <polylist material="cinza" count="6">
+        <input semantic="VERTEX" source="#Base_Cabecote_Movel-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Base_Cabecote_Movel-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Cabecote_Movel-geom" name="Cabecote_Movel"><mesh>
+      <source id="Cabecote_Movel-geom-pos"><float_array id="Cabecote_Movel-geom-pos-arr" count="24">0.54 -0.11 1.11 0.54 -0.11 1.29 0.54 0.11 1.11 0.54 0.11 1.29 0.76 -0.11 1.11 0.76 -0.11 1.29 0.76 0.11 1.11 0.76 0.11 1.29</float_array>
+        <technique_common><accessor source="#Cabecote_Movel-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Cabecote_Movel-geom-nor"><float_array id="Cabecote_Movel-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Cabecote_Movel-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Cabecote_Movel-geom-vtx"><input semantic="POSITION" source="#Cabecote_Movel-geom-pos"/></vertices>
+      <polylist material="verde" count="6">
+        <input semantic="VERTEX" source="#Cabecote_Movel-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Cabecote_Movel-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Mangote-geom" name="Mangote"><mesh>
+      <source id="Mangote-geom-pos"><float_array id="Mangote-geom-pos-arr" count="192">0.41 0.035 1.25 0.41 0.03433 1.25683 0.41 0.03234 1.26339 0.41 0.0291 1.26944 0.41 0.02475 1.27475 0.41 0.01944 1.2791 0.41 0.01339 1.28234 0.41 0.00683 1.28433 0.41 0 1.285 0.41 -0.00683 1.28433 0.41 -0.01339 1.28234 0.41 -0.01944 1.2791 0.41 -0.02475 1.27475 0.41 -0.0291 1.26944 0.41 -0.03234 1.26339 0.41 -0.03433 1.25683 0.41 -0.035 1.25 0.41 -0.03433 1.24317 0.41 -0.03234 1.23661 0.41 -0.0291 1.23056 0.41 -0.02475 1.22525 0.41 -0.01944 1.2209 0.41 -0.01339 1.21766 0.41 -0.00683 1.21567 0.41 -0 1.215 0.41 0.00683 1.21567 0.41 0.01339 1.21766 0.41 0.01944 1.2209 0.41 0.02475 1.22525 0.41 0.0291 1.23056 0.41 0.03234 1.23661 0.41 0.03433 1.24317 0.55 0.035 1.25 0.55 0.03433 1.25683 0.55 0.03234 1.26339 0.55 0.0291 1.26944 0.55 0.02475 1.27475 0.55 0.01944 1.2791 0.55 0.01339 1.28234 0.55 0.00683 1.28433 0.55 0 1.285 0.55 -0.00683 1.28433 0.55 -0.01339 1.28234 0.55 -0.01944 1.2791 0.55 -0.02475 1.27475 0.55 -0.0291 1.26944 0.55 -0.03234 1.26339 0.55 -0.03433 1.25683 0.55 -0.035 1.25 0.55 -0.03433 1.24317 0.55 -0.03234 1.23661 0.55 -0.0291 1.23056 0.55 -0.02475 1.22525 0.55 -0.01944 1.2209 0.55 -0.01339 1.21766 0.55 -0.00683 1.21567 0.55 -0 1.215 0.55 0.00683 1.21567 0.55 0.01339 1.21766 0.55 0.01944 1.2209 0.55 0.02475 1.22525 0.55 0.0291 1.23056 0.55 0.03234 1.23661 0.55 0.03433 1.24317</float_array>
+        <technique_common><accessor source="#Mangote-geom-pos-arr" count="64" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Mangote-geom-nor"><float_array id="Mangote-geom-nor-arr" count="102">0 0.99518 0.09802 0 0.95694 0.29028 0 0.88192 0.4714 0 0.77301 0.63439 0 0.63439 0.77301 0 0.4714 0.88192 0 0.29028 0.95694 0 0.09802 0.99518 0 -0.09802 0.99518 0 -0.29028 0.95694 0 -0.4714 0.88192 0 -0.63439 0.77301 0 -0.77301 0.63439 0 -0.88192 0.4714 0 -0.95694 0.29028 0 -0.99518 0.09802 0 -0.99518 -0.09802 0 -0.95694 -0.29028 0 -0.88192 -0.4714 0 -0.77301 -0.63439 0 -0.63439 -0.77301 0 -0.4714 -0.88192 0 -0.29028 -0.95694 0 -0.09802 -0.99518 0 0.09802 -0.99518 0 0.29028 -0.95694 0 0.4714 -0.88192 0 0.63439 -0.77301 0 0.77301 -0.63439 0 0.88192 -0.4714 0 0.95694 -0.29028 0 0.99518 -0.09802 -1 0 0 1 -0 0</float_array>
+        <technique_common><accessor source="#Mangote-geom-nor-arr" count="34" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Mangote-geom-vtx"><input semantic="POSITION" source="#Mangote-geom-pos"/></vertices>
+      <polylist material="aco" count="34">
+        <input semantic="VERTEX" source="#Mangote-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Mangote-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 32 32</vcount>
+        <p>0 0 1 0 33 0 32 0 1 1 2 1 34 1 33 1 2 2 3 2 35 2 34 2 3 3 4 3 36 3 35 3 4 4 5 4 37 4 36 4 5 5 6 5 38 5 37 5 6 6 7 6 39 6 38 6 7 7 8 7 40 7 39 7 8 8 9 8 41 8 40 8 9 9 10 9 42 9 41 9 10 10 11 10 43 10 42 10 11 11 12 11 44 11 43 11 12 12 13 12 45 12 44 12 13 13 14 13 46 13 45 13 14 14 15 14 47 14 46 14 15 15 16 15 48 15 47 15 16 16 17 16 49 16 48 16 17 17 18 17 50 17 49 17 18 18 19 18 51 18 50 18 19 19 20 19 52 19 51 19 20 20 21 20 53 20 52 20 21 21 22 21 54 21 53 21 22 22 23 22 55 22 54 22 23 23 24 23 56 23 55 23 24 24 25 24 57 24 56 24 25 25 26 25 58 25 57 25 26 26 27 26 59 26 58 26 27 27 28 27 60 27 59 27 28 28 29 28 61 28 60 28 29 29 30 29 62 29 61 29 30 30 31 30 63 30 62 30 31 31 0 31 32 31 63 31 31 32 30 32 29 32 28 32 27 32 26 32 25 32 24 32 23 32 22 32 21 32 20 32 19 32 18 32 17 32 16 32 15 32 14 32 13 32 12 32 11 32 10 32 9 32 8 32 7 32 6 32 5 32 4 32 3 32 2 32 1 32 0 32 32 33 33 33 34 33 35 33 36 33 37 33 38 33 39 33 40 33 41 33 42 33 43 33 44 33 45 33 46 33 47 33 48 33 49 33 50 33 51 33 52 33 53 33 54 33 55 33 56 33 57 33 58 33 59 33 60 33 61 33 62 33 63 33</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Contraponta-geom" name="Contraponta"><mesh>
+      <source id="Contraponta-geom-pos"><float_array id="Contraponta-geom-pos-arr" count="96">0.38 0.015 1.25 0.38 0.01386 1.25574 0.38 0.01061 1.26061 0.38 0.00574 1.26386 0.38 0 1.265 0.38 -0.00574 1.26386 0.38 -0.01061 1.26061 0.38 -0.01386 1.25574 0.38 -0.015 1.25 0.38 -0.01386 1.24426 0.38 -0.01061 1.23939 0.38 -0.00574 1.23614 0.38 -0 1.235 0.38 0.00574 1.23614 0.38 0.01061 1.23939 0.38 0.01386 1.24426 0.41 0.015 1.25 0.41 0.01386 1.25574 0.41 0.01061 1.26061 0.41 0.00574 1.26386 0.41 0 1.265 0.41 -0.00574 1.26386 0.41 -0.01061 1.26061 0.41 -0.01386 1.25574 0.41 -0.015 1.25 0.41 -0.01386 1.24426 0.41 -0.01061 1.23939 0.41 -0.00574 1.23614 0.41 -0 1.235 0.41 0.00574 1.23614 0.41 0.01061 1.23939 0.41 0.01386 1.24426</float_array>
+        <technique_common><accessor source="#Contraponta-geom-pos-arr" count="32" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Contraponta-geom-nor"><float_array id="Contraponta-geom-nor-arr" count="54">0 0.98079 0.19509 0 0.83147 0.55557 0 0.55557 0.83147 0 0.19509 0.98079 0 -0.19509 0.98079 0 -0.55557 0.83147 0 -0.83147 0.55557 0 -0.98079 0.19509 0 -0.98079 -0.19509 0 -0.83147 -0.55557 0 -0.55557 -0.83147 0 -0.19509 -0.98079 0 0.19509 -0.98079 0 0.55557 -0.83147 0 0.83147 -0.55557 0 0.98079 -0.19509 -1 0 0 1 -0 0</float_array>
+        <technique_common><accessor source="#Contraponta-geom-nor-arr" count="18" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Contraponta-geom-vtx"><input semantic="POSITION" source="#Contraponta-geom-pos"/></vertices>
+      <polylist material="aco" count="18">
+        <input semantic="VERTEX" source="#Contraponta-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Contraponta-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 16 16</vcount>
+        <p>0 0 1 0 17 0 16 0 1 1 2 1 18 1 17 1 2 2 3 2 19 2 18 2 3 3 4 3 20 3 19 3 4 4 5 4 21 4 20 4 5 5 6 5 22 5 21 5 6 6 7 6 23 6 22 6 7 7 8 7 24 7 23 7 8 8 9 8 25 8 24 8 9 9 10 9 26 9 25 9 10 10 11 10 27 10 26 10 11 11 12 11 28 11 27 11 12 12 13 12 29 12 28 12 13 13 14 13 30 13 29 13 14 14 15 14 31 14 30 14 15 15 0 15 16 15 31 15 15 16 14 16 13 16 12 16 11 16 10 16 9 16 8 16 7 16 6 16 5 16 4 16 3 16 2 16 1 16 0 16 16 17 17 17 18 17 19 17 20 17 21 17 22 17 23 17 24 17 25 17 26 17 27 17 28 17 29 17 30 17 31 17</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Volante_Cabecote_Movel-geom" name="Volante_Cabecote_Movel"><mesh>
+      <source id="Volante_Cabecote_Movel-geom-pos"><float_array id="Volante_Cabecote_Movel-geom-pos-arr" count="192">0.78 0.07 1.25 0.78 0.06865 1.26366 0.78 0.06467 1.27679 0.78 0.0582 1.28889 0.78 0.0495 1.2995 0.78 0.03889 1.3082 0.78 0.02679 1.31467 0.78 0.01366 1.31865 0.78 0 1.32 0.78 -0.01366 1.31865 0.78 -0.02679 1.31467 0.78 -0.03889 1.3082 0.78 -0.0495 1.2995 0.78 -0.0582 1.28889 0.78 -0.06467 1.27679 0.78 -0.06865 1.26366 0.78 -0.07 1.25 0.78 -0.06865 1.23634 0.78 -0.06467 1.22321 0.78 -0.0582 1.21111 0.78 -0.0495 1.2005 0.78 -0.03889 1.1918 0.78 -0.02679 1.18533 0.78 -0.01366 1.18135 0.78 -0 1.18 0.78 0.01366 1.18135 0.78 0.02679 1.18533 0.78 0.03889 1.1918 0.78 0.0495 1.2005 0.78 0.0582 1.21111 0.78 0.06467 1.22321 0.78 0.06865 1.23634 0.8 0.07 1.25 0.8 0.06865 1.26366 0.8 0.06467 1.27679 0.8 0.0582 1.28889 0.8 0.0495 1.2995 0.8 0.03889 1.3082 0.8 0.02679 1.31467 0.8 0.01366 1.31865 0.8 0 1.32 0.8 -0.01366 1.31865 0.8 -0.02679 1.31467 0.8 -0.03889 1.3082 0.8 -0.0495 1.2995 0.8 -0.0582 1.28889 0.8 -0.06467 1.27679 0.8 -0.06865 1.26366 0.8 -0.07 1.25 0.8 -0.06865 1.23634 0.8 -0.06467 1.22321 0.8 -0.0582 1.21111 0.8 -0.0495 1.2005 0.8 -0.03889 1.1918 0.8 -0.02679 1.18533 0.8 -0.01366 1.18135 0.8 -0 1.18 0.8 0.01366 1.18135 0.8 0.02679 1.18533 0.8 0.03889 1.1918 0.8 0.0495 1.2005 0.8 0.0582 1.21111 0.8 0.06467 1.22321 0.8 0.06865 1.23634</float_array>
+        <technique_common><accessor source="#Volante_Cabecote_Movel-geom-pos-arr" count="64" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Volante_Cabecote_Movel-geom-nor"><float_array id="Volante_Cabecote_Movel-geom-nor-arr" count="102">0 0.99518 0.09802 0 0.95694 0.29028 0 0.88192 0.4714 0 0.77301 0.63439 0 0.63439 0.77301 0 0.4714 0.88192 0 0.29028 0.95694 0 0.09802 0.99518 0 -0.09802 0.99518 0 -0.29028 0.95694 0 -0.4714 0.88192 0 -0.63439 0.77301 0 -0.77301 0.63439 0 -0.88192 0.4714 0 -0.95694 0.29028 0 -0.99518 0.09802 0 -0.99518 -0.09802 0 -0.95694 -0.29028 0 -0.88192 -0.4714 0 -0.77301 -0.63439 0 -0.63439 -0.77301 0 -0.4714 -0.88192 0 -0.29028 -0.95694 0 -0.09802 -0.99518 0 0.09802 -0.99518 0 0.29028 -0.95694 0 0.4714 -0.88192 0 0.63439 -0.77301 0 0.77301 -0.63439 0 0.88192 -0.4714 0 0.95694 -0.29028 0 0.99518 -0.09802 -1 -0 0 1 0 0</float_array>
+        <technique_common><accessor source="#Volante_Cabecote_Movel-geom-nor-arr" count="34" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Volante_Cabecote_Movel-geom-vtx"><input semantic="POSITION" source="#Volante_Cabecote_Movel-geom-pos"/></vertices>
+      <polylist material="aco" count="34">
+        <input semantic="VERTEX" source="#Volante_Cabecote_Movel-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Volante_Cabecote_Movel-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 32 32</vcount>
+        <p>0 0 1 0 33 0 32 0 1 1 2 1 34 1 33 1 2 2 3 2 35 2 34 2 3 3 4 3 36 3 35 3 4 4 5 4 37 4 36 4 5 5 6 5 38 5 37 5 6 6 7 6 39 6 38 6 7 7 8 7 40 7 39 7 8 8 9 8 41 8 40 8 9 9 10 9 42 9 41 9 10 10 11 10 43 10 42 10 11 11 12 11 44 11 43 11 12 12 13 12 45 12 44 12 13 13 14 13 46 13 45 13 14 14 15 14 47 14 46 14 15 15 16 15 48 15 47 15 16 16 17 16 49 16 48 16 17 17 18 17 50 17 49 17 18 18 19 18 51 18 50 18 19 19 20 19 52 19 51 19 20 20 21 20 53 20 52 20 21 21 22 21 54 21 53 21 22 22 23 22 55 22 54 22 23 23 24 23 56 23 55 23 24 24 25 24 57 24 56 24 25 25 26 25 58 25 57 25 26 26 27 26 59 26 58 26 27 27 28 27 60 27 59 27 28 28 29 28 61 28 60 28 29 29 30 29 62 29 61 29 30 30 31 30 63 30 62 30 31 31 0 31 32 31 63 31 31 32 30 32 29 32 28 32 27 32 26 32 25 32 24 32 23 32 22 32 21 32 20 32 19 32 18 32 17 32 16 32 15 32 14 32 13 32 12 32 11 32 10 32 9 32 8 32 7 32 6 32 5 32 4 32 3 32 2 32 1 32 0 32 32 33 33 33 34 33 35 33 36 33 37 33 38 33 39 33 40 33 41 33 42 33 43 33 44 33 45 33 46 33 47 33 48 33 49 33 50 33 51 33 52 33 53 33 54 33 55 33 56 33 57 33 58 33 59 33 60 33 61 33 62 33 63 33</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Manipulo_Cabecote_Movel-geom" name="Manipulo_Cabecote_Movel"><mesh>
+      <source id="Manipulo_Cabecote_Movel-geom-pos"><float_array id="Manipulo_Cabecote_Movel-geom-pos-arr" count="72">0.8 0.01 1.3 0.8 0.00866 1.305 0.8 0.005 1.30866 0.8 0 1.31 0.8 -0.005 1.30866 0.8 -0.00866 1.305 0.8 -0.01 1.3 0.8 -0.00866 1.295 0.8 -0.005 1.29134 0.8 -0 1.29 0.8 0.005 1.29134 0.8 0.00866 1.295 0.86 0.01 1.3 0.86 0.00866 1.305 0.86 0.005 1.30866 0.86 0 1.31 0.86 -0.005 1.30866 0.86 -0.00866 1.305 0.86 -0.01 1.3 0.86 -0.00866 1.295 0.86 -0.005 1.29134 0.86 -0 1.29 0.86 0.005 1.29134 0.86 0.00866 1.295</float_array>
+        <technique_common><accessor source="#Manipulo_Cabecote_Movel-geom-pos-arr" count="24" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Manipulo_Cabecote_Movel-geom-nor"><float_array id="Manipulo_Cabecote_Movel-geom-nor-arr" count="42">0 0.96593 0.25882 0 0.70711 0.70711 0 0.25882 0.96593 0 -0.25882 0.96593 0 -0.70711 0.70711 0 -0.96593 0.25882 0 -0.96593 -0.25882 0 -0.70711 -0.70711 0 -0.25882 -0.96593 0 0.25882 -0.96593 0 0.70711 -0.70711 0 0.96593 -0.25882 -1 0 0 1 0 0</float_array>
+        <technique_common><accessor source="#Manipulo_Cabecote_Movel-geom-nor-arr" count="14" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Manipulo_Cabecote_Movel-geom-vtx"><input semantic="POSITION" source="#Manipulo_Cabecote_Movel-geom-pos"/></vertices>
+      <polylist material="preto" count="14">
+        <input semantic="VERTEX" source="#Manipulo_Cabecote_Movel-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Manipulo_Cabecote_Movel-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 12 12</vcount>
+        <p>0 0 1 0 13 0 12 0 1 1 2 1 14 1 13 1 2 2 3 2 15 2 14 2 3 3 4 3 16 3 15 3 4 4 5 4 17 4 16 4 5 5 6 5 18 5 17 5 6 6 7 6 19 6 18 6 7 7 8 7 20 7 19 7 8 8 9 8 21 8 20 8 9 9 10 9 22 9 21 9 10 10 11 10 23 10 22 10 11 11 0 11 12 11 23 11 11 12 10 12 9 12 8 12 7 12 6 12 5 12 4 12 3 12 2 12 1 12 0 12 12 13 13 13 14 13 15 13 16 13 17 13 18 13 19 13 20 13 21 13 22 13 23 13</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Carro_Longitudinal-geom" name="Carro_Longitudinal"><mesh>
+      <source id="Carro_Longitudinal-geom-pos"><float_array id="Carro_Longitudinal-geom-pos-arr" count="24">0.01 -0.21 1.07 0.01 -0.21 1.11 0.01 0.21 1.07 0.01 0.21 1.11 0.29 -0.21 1.07 0.29 -0.21 1.11 0.29 0.21 1.07 0.29 0.21 1.11</float_array>
+        <technique_common><accessor source="#Carro_Longitudinal-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Carro_Longitudinal-geom-nor"><float_array id="Carro_Longitudinal-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Carro_Longitudinal-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Carro_Longitudinal-geom-vtx"><input semantic="POSITION" source="#Carro_Longitudinal-geom-pos"/></vertices>
+      <polylist material="cinza" count="6">
+        <input semantic="VERTEX" source="#Carro_Longitudinal-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Carro_Longitudinal-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Avental-geom" name="Avental"><mesh>
+      <source id="Avental-geom-pos"><float_array id="Avental-geom-pos-arr" count="24">0 -0.28 0.87 0 -0.28 1.09 0 -0.2 0.87 0 -0.2 1.09 0.3 -0.28 0.87 0.3 -0.28 1.09 0.3 -0.2 0.87 0.3 -0.2 1.09</float_array>
+        <technique_common><accessor source="#Avental-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Avental-geom-nor"><float_array id="Avental-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Avental-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Avental-geom-vtx"><input semantic="POSITION" source="#Avental-geom-pos"/></vertices>
+      <polylist material="verde" count="6">
+        <input semantic="VERTEX" source="#Avental-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Avental-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Volante_Avental-geom" name="Volante_Avental"><mesh>
+      <source id="Volante_Avental-geom-pos"><float_array id="Volante_Avental-geom-pos-arr" count="192">0.08 -0.31 1.05 0.09366 -0.31 1.04865 0.10679 -0.31 1.04467 0.11889 -0.31 1.0382 0.1295 -0.31 1.0295 0.1382 -0.31 1.01889 0.14467 -0.31 1.00679 0.14865 -0.31 0.99366 0.15 -0.31 0.98 0.14865 -0.31 0.96634 0.14467 -0.31 0.95321 0.1382 -0.31 0.94111 0.1295 -0.31 0.9305 0.11889 -0.31 0.9218 0.10679 -0.31 0.91533 0.09366 -0.31 0.91135 0.08 -0.31 0.91 0.06634 -0.31 0.91135 0.05321 -0.31 0.91533 0.04111 -0.31 0.9218 0.0305 -0.31 0.9305 0.0218 -0.31 0.94111 0.01533 -0.31 0.95321 0.01135 -0.31 0.96634 0.01 -0.31 0.98 0.01135 -0.31 0.99366 0.01533 -0.31 1.00679 0.0218 -0.31 1.01889 0.0305 -0.31 1.0295 0.04111 -0.31 1.0382 0.05321 -0.31 1.04467 0.06634 -0.31 1.04865 0.08 -0.29 1.05 0.09366 -0.29 1.04865 0.10679 -0.29 1.04467 0.11889 -0.29 1.0382 0.1295 -0.29 1.0295 0.1382 -0.29 1.01889 0.14467 -0.29 1.00679 0.14865 -0.29 0.99366 0.15 -0.29 0.98 0.14865 -0.29 0.96634 0.14467 -0.29 0.95321 0.1382 -0.29 0.94111 0.1295 -0.29 0.9305 0.11889 -0.29 0.9218 0.10679 -0.29 0.91533 0.09366 -0.29 0.91135 0.08 -0.29 0.91 0.06634 -0.29 0.91135 0.05321 -0.29 0.91533 0.04111 -0.29 0.9218 0.0305 -0.29 0.9305 0.0218 -0.29 0.94111 0.01533 -0.29 0.95321 0.01135 -0.29 0.96634 0.01 -0.29 0.98 0.01135 -0.29 0.99366 0.01533 -0.29 1.00679 0.0218 -0.29 1.01889 0.0305 -0.29 1.0295 0.04111 -0.29 1.0382 0.05321 -0.29 1.04467 0.06634 -0.29 1.04865</float_array>
+        <technique_common><accessor source="#Volante_Avental-geom-pos-arr" count="64" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Volante_Avental-geom-nor"><float_array id="Volante_Avental-geom-nor-arr" count="102">0.09802 0 0.99518 0.29028 0 0.95694 0.4714 0 0.88192 0.63439 0 0.77301 0.77301 0 0.63439 0.88192 0 0.4714 0.95694 0 0.29028 0.99518 0 0.09802 0.99518 0 -0.09802 0.95694 0 -0.29028 0.88192 0 -0.4714 0.77301 0 -0.63439 0.63439 0 -0.77301 0.4714 0 -0.88192 0.29028 0 -0.95694 0.09802 0 -0.99518 -0.09802 0 -0.99518 -0.29028 0 -0.95694 -0.4714 0 -0.88192 -0.63439 0 -0.77301 -0.77301 0 -0.63439 -0.88192 0 -0.4714 -0.95694 0 -0.29028 -0.99518 0 -0.09802 -0.99518 0 0.09802 -0.95694 0 0.29028 -0.88192 0 0.4714 -0.77301 0 0.63439 -0.63439 0 0.77301 -0.4714 0 0.88192 -0.29028 0 0.95694 -0.09802 0 0.99518 0 -1 0 0 1 -0</float_array>
+        <technique_common><accessor source="#Volante_Avental-geom-nor-arr" count="34" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Volante_Avental-geom-vtx"><input semantic="POSITION" source="#Volante_Avental-geom-pos"/></vertices>
+      <polylist material="aco" count="34">
+        <input semantic="VERTEX" source="#Volante_Avental-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Volante_Avental-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 32 32</vcount>
+        <p>0 0 1 0 33 0 32 0 1 1 2 1 34 1 33 1 2 2 3 2 35 2 34 2 3 3 4 3 36 3 35 3 4 4 5 4 37 4 36 4 5 5 6 5 38 5 37 5 6 6 7 6 39 6 38 6 7 7 8 7 40 7 39 7 8 8 9 8 41 8 40 8 9 9 10 9 42 9 41 9 10 10 11 10 43 10 42 10 11 11 12 11 44 11 43 11 12 12 13 12 45 12 44 12 13 13 14 13 46 13 45 13 14 14 15 14 47 14 46 14 15 15 16 15 48 15 47 15 16 16 17 16 49 16 48 16 17 17 18 17 50 17 49 17 18 18 19 18 51 18 50 18 19 19 20 19 52 19 51 19 20 20 21 20 53 20 52 20 21 21 22 21 54 21 53 21 22 22 23 22 55 22 54 22 23 23 24 23 56 23 55 23 24 24 25 24 57 24 56 24 25 25 26 25 58 25 57 25 26 26 27 26 59 26 58 26 27 27 28 27 60 27 59 27 28 28 29 28 61 28 60 28 29 29 30 29 62 29 61 29 30 30 31 30 63 30 62 30 31 31 0 31 32 31 63 31 31 32 30 32 29 32 28 32 27 32 26 32 25 32 24 32 23 32 22 32 21 32 20 32 19 32 18 32 17 32 16 32 15 32 14 32 13 32 12 32 11 32 10 32 9 32 8 32 7 32 6 32 5 32 4 32 3 32 2 32 1 32 0 32 32 33 33 33 34 33 35 33 36 33 37 33 38 33 39 33 40 33 41 33 42 33 43 33 44 33 45 33 46 33 47 33 48 33 49 33 50 33 51 33 52 33 53 33 54 33 55 33 56 33 57 33 58 33 59 33 60 33 61 33 62 33 63 33</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Manipulo_Avental-geom" name="Manipulo_Avental"><mesh>
+      <source id="Manipulo_Avental-geom-pos"><float_array id="Manipulo_Avental-geom-pos-arr" count="72">0.08 -0.355 1.04 0.085 -0.355 1.03866 0.08866 -0.355 1.035 0.09 -0.355 1.03 0.08866 -0.355 1.025 0.085 -0.355 1.02134 0.08 -0.355 1.02 0.075 -0.355 1.02134 0.07134 -0.355 1.025 0.07 -0.355 1.03 0.07134 -0.355 1.035 0.075 -0.355 1.03866 0.08 -0.305 1.04 0.085 -0.305 1.03866 0.08866 -0.305 1.035 0.09 -0.305 1.03 0.08866 -0.305 1.025 0.085 -0.305 1.02134 0.08 -0.305 1.02 0.075 -0.305 1.02134 0.07134 -0.305 1.025 0.07 -0.305 1.03 0.07134 -0.305 1.035 0.075 -0.305 1.03866</float_array>
+        <technique_common><accessor source="#Manipulo_Avental-geom-pos-arr" count="24" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Manipulo_Avental-geom-nor"><float_array id="Manipulo_Avental-geom-nor-arr" count="42">0.25882 0 0.96593 0.70711 0 0.70711 0.96593 0 0.25882 0.96593 0 -0.25882 0.70711 0 -0.70711 0.25882 0 -0.96593 -0.25882 0 -0.96593 -0.70711 0 -0.70711 -0.96593 0 -0.25882 -0.96593 0 0.25882 -0.70711 0 0.70711 -0.25882 0 0.96593 0 -1 -0 0 1 0</float_array>
+        <technique_common><accessor source="#Manipulo_Avental-geom-nor-arr" count="14" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Manipulo_Avental-geom-vtx"><input semantic="POSITION" source="#Manipulo_Avental-geom-pos"/></vertices>
+      <polylist material="preto" count="14">
+        <input semantic="VERTEX" source="#Manipulo_Avental-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Manipulo_Avental-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 12 12</vcount>
+        <p>0 0 1 0 13 0 12 0 1 1 2 1 14 1 13 1 2 2 3 2 15 2 14 2 3 3 4 3 16 3 15 3 4 4 5 4 17 4 16 4 5 5 6 5 18 5 17 5 6 6 7 6 19 6 18 6 7 7 8 7 20 7 19 7 8 8 9 8 21 8 20 8 9 9 10 9 22 9 21 9 10 10 11 10 23 10 22 10 11 11 0 11 12 11 23 11 11 12 10 12 9 12 8 12 7 12 6 12 5 12 4 12 3 12 2 12 1 12 0 12 12 13 13 13 14 13 15 13 16 13 17 13 18 13 19 13 20 13 21 13 22 13 23 13</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Carro_Transversal-geom" name="Carro_Transversal"><mesh>
+      <source id="Carro_Transversal-geom-pos"><float_array id="Carro_Transversal-geom-pos-arr" count="24">0.06 -0.17 1.11 0.06 -0.17 1.15 0.06 0.13 1.11 0.06 0.13 1.15 0.24 -0.17 1.11 0.24 -0.17 1.15 0.24 0.13 1.11 0.24 0.13 1.15</float_array>
+        <technique_common><accessor source="#Carro_Transversal-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Carro_Transversal-geom-nor"><float_array id="Carro_Transversal-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Carro_Transversal-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Carro_Transversal-geom-vtx"><input semantic="POSITION" source="#Carro_Transversal-geom-pos"/></vertices>
+      <polylist material="cinza" count="6">
+        <input semantic="VERTEX" source="#Carro_Transversal-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Carro_Transversal-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Carro_Superior-geom" name="Carro_Superior"><mesh>
+      <source id="Carro_Superior-geom-pos"><float_array id="Carro_Superior-geom-pos-arr" count="24">0.09 -0.14 1.15 0.09 -0.14 1.19 0.09 0.02 1.15 0.09 0.02 1.19 0.21 -0.14 1.15 0.21 -0.14 1.19 0.21 0.02 1.15 0.21 0.02 1.19</float_array>
+        <technique_common><accessor source="#Carro_Superior-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Carro_Superior-geom-nor"><float_array id="Carro_Superior-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Carro_Superior-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Carro_Superior-geom-vtx"><input semantic="POSITION" source="#Carro_Superior-geom-pos"/></vertices>
+      <polylist material="cinza" count="6">
+        <input semantic="VERTEX" source="#Carro_Superior-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Carro_Superior-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Porta_Ferramenta-geom" name="Porta_Ferramenta"><mesh>
+      <source id="Porta_Ferramenta-geom-pos"><float_array id="Porta_Ferramenta-geom-pos-arr" count="24">0.11 -0.11 1.185 0.11 -0.11 1.255 0.11 -0.03 1.185 0.11 -0.03 1.255 0.19 -0.11 1.185 0.19 -0.11 1.255 0.19 -0.03 1.185 0.19 -0.03 1.255</float_array>
+        <technique_common><accessor source="#Porta_Ferramenta-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Porta_Ferramenta-geom-nor"><float_array id="Porta_Ferramenta-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Porta_Ferramenta-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Porta_Ferramenta-geom-vtx"><input semantic="POSITION" source="#Porta_Ferramenta-geom-pos"/></vertices>
+      <polylist material="aco" count="6">
+        <input semantic="VERTEX" source="#Porta_Ferramenta-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Porta_Ferramenta-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Ferramenta_Corte-geom" name="Ferramenta_Corte"><mesh>
+      <source id="Ferramenta_Corte-geom-pos"><float_array id="Ferramenta_Corte-geom-pos-arr" count="24">0.1425 -0.06 1.2275 0.1425 -0.06 1.2425 0.1425 0.06 1.2275 0.1425 0.06 1.2425 0.1575 -0.06 1.2275 0.1575 -0.06 1.2425 0.1575 0.06 1.2275 0.1575 0.06 1.2425</float_array>
+        <technique_common><accessor source="#Ferramenta_Corte-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Ferramenta_Corte-geom-nor"><float_array id="Ferramenta_Corte-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Ferramenta_Corte-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Ferramenta_Corte-geom-vtx"><input semantic="POSITION" source="#Ferramenta_Corte-geom-pos"/></vertices>
+      <polylist material="preto" count="6">
+        <input semantic="VERTEX" source="#Ferramenta_Corte-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Ferramenta_Corte-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Volante_Transversal-geom" name="Volante_Transversal"><mesh>
+      <source id="Volante_Transversal-geom-pos"><float_array id="Volante_Transversal-geom-pos-arr" count="192">0.15 -0.2075 1.175 0.15878 -0.2075 1.17414 0.16722 -0.2075 1.17157 0.175 -0.2075 1.16742 0.18182 -0.2075 1.16182 0.18742 -0.2075 1.155 0.19157 -0.2075 1.14722 0.19414 -0.2075 1.13878 0.195 -0.2075 1.13 0.19414 -0.2075 1.12122 0.19157 -0.2075 1.11278 0.18742 -0.2075 1.105 0.18182 -0.2075 1.09818 0.175 -0.2075 1.09258 0.16722 -0.2075 1.08843 0.15878 -0.2075 1.08586 0.15 -0.2075 1.085 0.14122 -0.2075 1.08586 0.13278 -0.2075 1.08843 0.125 -0.2075 1.09258 0.11818 -0.2075 1.09818 0.11258 -0.2075 1.105 0.10843 -0.2075 1.11278 0.10586 -0.2075 1.12122 0.105 -0.2075 1.13 0.10586 -0.2075 1.13878 0.10843 -0.2075 1.14722 0.11258 -0.2075 1.155 0.11818 -0.2075 1.16182 0.125 -0.2075 1.16742 0.13278 -0.2075 1.17157 0.14122 -0.2075 1.17414 0.15 -0.1925 1.175 0.15878 -0.1925 1.17414 0.16722 -0.1925 1.17157 0.175 -0.1925 1.16742 0.18182 -0.1925 1.16182 0.18742 -0.1925 1.155 0.19157 -0.1925 1.14722 0.19414 -0.1925 1.13878 0.195 -0.1925 1.13 0.19414 -0.1925 1.12122 0.19157 -0.1925 1.11278 0.18742 -0.1925 1.105 0.18182 -0.1925 1.09818 0.175 -0.1925 1.09258 0.16722 -0.1925 1.08843 0.15878 -0.1925 1.08586 0.15 -0.1925 1.085 0.14122 -0.1925 1.08586 0.13278 -0.1925 1.08843 0.125 -0.1925 1.09258 0.11818 -0.1925 1.09818 0.11258 -0.1925 1.105 0.10843 -0.1925 1.11278 0.10586 -0.1925 1.12122 0.105 -0.1925 1.13 0.10586 -0.1925 1.13878 0.10843 -0.1925 1.14722 0.11258 -0.1925 1.155 0.11818 -0.1925 1.16182 0.125 -0.1925 1.16742 0.13278 -0.1925 1.17157 0.14122 -0.1925 1.17414</float_array>
+        <technique_common><accessor source="#Volante_Transversal-geom-pos-arr" count="64" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Volante_Transversal-geom-nor"><float_array id="Volante_Transversal-geom-nor-arr" count="102">0.09802 0 0.99518 0.29028 0 0.95694 0.4714 0 0.88192 0.63439 0 0.77301 0.77301 0 0.63439 0.88192 0 0.4714 0.95694 0 0.29028 0.99518 0 0.09802 0.99518 0 -0.09802 0.95694 0 -0.29028 0.88192 0 -0.4714 0.77301 0 -0.63439 0.63439 0 -0.77301 0.4714 0 -0.88192 0.29028 0 -0.95694 0.09802 0 -0.99518 -0.09802 0 -0.99518 -0.29028 0 -0.95694 -0.4714 0 -0.88192 -0.63439 0 -0.77301 -0.77301 0 -0.63439 -0.88192 0 -0.4714 -0.95694 0 -0.29028 -0.99518 0 -0.09802 -0.99518 0 0.09802 -0.95694 0 0.29028 -0.88192 0 0.4714 -0.77301 0 0.63439 -0.63439 0 0.77301 -0.4714 0 0.88192 -0.29028 0 0.95694 -0.09802 0 0.99518 0 -1 -0 0 1 -0</float_array>
+        <technique_common><accessor source="#Volante_Transversal-geom-nor-arr" count="34" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Volante_Transversal-geom-vtx"><input semantic="POSITION" source="#Volante_Transversal-geom-pos"/></vertices>
+      <polylist material="aco" count="34">
+        <input semantic="VERTEX" source="#Volante_Transversal-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Volante_Transversal-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 32 32</vcount>
+        <p>0 0 1 0 33 0 32 0 1 1 2 1 34 1 33 1 2 2 3 2 35 2 34 2 3 3 4 3 36 3 35 3 4 4 5 4 37 4 36 4 5 5 6 5 38 5 37 5 6 6 7 6 39 6 38 6 7 7 8 7 40 7 39 7 8 8 9 8 41 8 40 8 9 9 10 9 42 9 41 9 10 10 11 10 43 10 42 10 11 11 12 11 44 11 43 11 12 12 13 12 45 12 44 12 13 13 14 13 46 13 45 13 14 14 15 14 47 14 46 14 15 15 16 15 48 15 47 15 16 16 17 16 49 16 48 16 17 17 18 17 50 17 49 17 18 18 19 18 51 18 50 18 19 19 20 19 52 19 51 19 20 20 21 20 53 20 52 20 21 21 22 21 54 21 53 21 22 22 23 22 55 22 54 22 23 23 24 23 56 23 55 23 24 24 25 24 57 24 56 24 25 25 26 25 58 25 57 25 26 26 27 26 59 26 58 26 27 27 28 27 60 27 59 27 28 28 29 28 61 28 60 28 29 29 30 29 62 29 61 29 30 30 31 30 63 30 62 30 31 31 0 31 32 31 63 31 31 32 30 32 29 32 28 32 27 32 26 32 25 32 24 32 23 32 22 32 21 32 20 32 19 32 18 32 17 32 16 32 15 32 14 32 13 32 12 32 11 32 10 32 9 32 8 32 7 32 6 32 5 32 4 32 3 32 2 32 1 32 0 32 32 33 33 33 34 33 35 33 36 33 37 33 38 33 39 33 40 33 41 33 42 33 43 33 44 33 45 33 46 33 47 33 48 33 49 33 50 33 51 33 52 33 53 33 54 33 55 33 56 33 57 33 58 33 59 33 60 33 61 33 62 33 63 33</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Fuso-geom" name="Fuso"><mesh>
+      <source id="Fuso-geom-pos"><float_array id="Fuso-geom-pos-arr" count="96">-0.7 -0.138 0.9 -0.7 -0.13891 0.90459 -0.7 -0.14151 0.90849 -0.7 -0.14541 0.91109 -0.7 -0.15 0.912 -0.7 -0.15459 0.91109 -0.7 -0.15849 0.90849 -0.7 -0.16109 0.90459 -0.7 -0.162 0.9 -0.7 -0.16109 0.89541 -0.7 -0.15849 0.89151 -0.7 -0.15459 0.88891 -0.7 -0.15 0.888 -0.7 -0.14541 0.88891 -0.7 -0.14151 0.89151 -0.7 -0.13891 0.89541 0.9 -0.138 0.9 0.9 -0.13891 0.90459 0.9 -0.14151 0.90849 0.9 -0.14541 0.91109 0.9 -0.15 0.912 0.9 -0.15459 0.91109 0.9 -0.15849 0.90849 0.9 -0.16109 0.90459 0.9 -0.162 0.9 0.9 -0.16109 0.89541 0.9 -0.15849 0.89151 0.9 -0.15459 0.88891 0.9 -0.15 0.888 0.9 -0.14541 0.88891 0.9 -0.14151 0.89151 0.9 -0.13891 0.89541</float_array>
+        <technique_common><accessor source="#Fuso-geom-pos-arr" count="32" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Fuso-geom-nor"><float_array id="Fuso-geom-nor-arr" count="54">0 0.98079 0.19509 0 0.83147 0.55557 0 0.55557 0.83147 0 0.19509 0.98079 0 -0.19509 0.98079 0 -0.55557 0.83147 0 -0.83147 0.55557 0 -0.98079 0.19509 0 -0.98079 -0.19509 0 -0.83147 -0.55557 0 -0.55557 -0.83147 0 -0.19509 -0.98079 0 0.19509 -0.98079 0 0.55557 -0.83147 0 0.83147 -0.55557 0 0.98079 -0.19509 -1 -0 0 1 -0 0</float_array>
+        <technique_common><accessor source="#Fuso-geom-nor-arr" count="18" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Fuso-geom-vtx"><input semantic="POSITION" source="#Fuso-geom-pos"/></vertices>
+      <polylist material="aco" count="18">
+        <input semantic="VERTEX" source="#Fuso-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Fuso-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 16 16</vcount>
+        <p>0 0 1 0 17 0 16 0 1 1 2 1 18 1 17 1 2 2 3 2 19 2 18 2 3 3 4 3 20 3 19 3 4 4 5 4 21 4 20 4 5 5 6 5 22 5 21 5 6 6 7 6 23 6 22 6 7 7 8 7 24 7 23 7 8 8 9 8 25 8 24 8 9 9 10 9 26 9 25 9 10 10 11 10 27 10 26 10 11 11 12 11 28 11 27 11 12 12 13 12 29 12 28 12 13 13 14 13 30 13 29 13 14 14 15 14 31 14 30 14 15 15 0 15 16 15 31 15 15 16 14 16 13 16 12 16 11 16 10 16 9 16 8 16 7 16 6 16 5 16 4 16 3 16 2 16 1 16 0 16 16 17 17 17 18 17 19 17 20 17 21 17 22 17 23 17 24 17 25 17 26 17 27 17 28 17 29 17 30 17 31 17</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Vara-geom" name="Vara"><mesh>
+      <source id="Vara-geom-pos"><float_array id="Vara-geom-pos-arr" count="96">-0.7 -0.14 0.86 -0.7 -0.14076 0.86383 -0.7 -0.14293 0.86707 -0.7 -0.14617 0.86924 -0.7 -0.15 0.87 -0.7 -0.15383 0.86924 -0.7 -0.15707 0.86707 -0.7 -0.15924 0.86383 -0.7 -0.16 0.86 -0.7 -0.15924 0.85617 -0.7 -0.15707 0.85293 -0.7 -0.15383 0.85076 -0.7 -0.15 0.85 -0.7 -0.14617 0.85076 -0.7 -0.14293 0.85293 -0.7 -0.14076 0.85617 0.9 -0.14 0.86 0.9 -0.14076 0.86383 0.9 -0.14293 0.86707 0.9 -0.14617 0.86924 0.9 -0.15 0.87 0.9 -0.15383 0.86924 0.9 -0.15707 0.86707 0.9 -0.15924 0.86383 0.9 -0.16 0.86 0.9 -0.15924 0.85617 0.9 -0.15707 0.85293 0.9 -0.15383 0.85076 0.9 -0.15 0.85 0.9 -0.14617 0.85076 0.9 -0.14293 0.85293 0.9 -0.14076 0.85617</float_array>
+        <technique_common><accessor source="#Vara-geom-pos-arr" count="32" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Vara-geom-nor"><float_array id="Vara-geom-nor-arr" count="54">0 0.98079 0.19509 0 0.83147 0.55557 0 0.55557 0.83147 0 0.19509 0.98079 0 -0.19509 0.98079 0 -0.55557 0.83147 0 -0.83147 0.55557 0 -0.98079 0.19509 0 -0.98079 -0.19509 0 -0.83147 -0.55557 0 -0.55557 -0.83147 0 -0.19509 -0.98079 0 0.19509 -0.98079 0 0.55557 -0.83147 0 0.83147 -0.55557 0 0.98079 -0.19509 -1 0 0 1 0 0</float_array>
+        <technique_common><accessor source="#Vara-geom-nor-arr" count="18" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Vara-geom-vtx"><input semantic="POSITION" source="#Vara-geom-pos"/></vertices>
+      <polylist material="aco" count="18">
+        <input semantic="VERTEX" source="#Vara-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Vara-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 16 16</vcount>
+        <p>0 0 1 0 17 0 16 0 1 1 2 1 18 1 17 1 2 2 3 2 19 2 18 2 3 3 4 3 20 3 19 3 4 4 5 4 21 4 20 4 5 5 6 5 22 5 21 5 6 6 7 6 23 6 22 6 7 7 8 7 24 7 23 7 8 8 9 8 25 8 24 8 9 9 10 9 26 9 25 9 10 10 11 10 27 10 26 10 11 11 12 11 28 11 27 11 12 12 13 12 29 12 28 12 13 13 14 13 30 13 29 13 14 14 15 14 31 14 30 14 15 15 0 15 16 15 31 15 15 16 14 16 13 16 12 16 11 16 10 16 9 16 8 16 7 16 6 16 5 16 4 16 3 16 2 16 1 16 0 16 16 17 17 17 18 17 19 17 20 17 21 17 22 17 23 17 24 17 25 17 26 17 27 17 28 17 29 17 30 17 31 17</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Motor-geom" name="Motor"><mesh>
+      <source id="Motor-geom-pos"><float_array id="Motor-geom-pos-arr" count="192">-0.7 0.22 0.45 -0.7 0.21769 0.47341 -0.7 0.21087 0.49592 -0.7 0.19978 0.51667 -0.7 0.18485 0.53485 -0.7 0.16667 0.54978 -0.7 0.14592 0.56087 -0.7 0.12341 0.56769 -0.7 0.1 0.57 -0.7 0.07659 0.56769 -0.7 0.05408 0.56087 -0.7 0.03333 0.54978 -0.7 0.01515 0.53485 -0.7 0.00022 0.51667 -0.7 -0.01087 0.49592 -0.7 -0.01769 0.47341 -0.7 -0.02 0.45 -0.7 -0.01769 0.42659 -0.7 -0.01087 0.40408 -0.7 0.00022 0.38333 -0.7 0.01515 0.36515 -0.7 0.03333 0.35022 -0.7 0.05408 0.33913 -0.7 0.07659 0.33231 -0.7 0.1 0.33 -0.7 0.12341 0.33231 -0.7 0.14592 0.33913 -0.7 0.16667 0.35022 -0.7 0.18485 0.36515 -0.7 0.19978 0.38333 -0.7 0.21087 0.40408 -0.7 0.21769 0.42659 -0.4 0.22 0.45 -0.4 0.21769 0.47341 -0.4 0.21087 0.49592 -0.4 0.19978 0.51667 -0.4 0.18485 0.53485 -0.4 0.16667 0.54978 -0.4 0.14592 0.56087 -0.4 0.12341 0.56769 -0.4 0.1 0.57 -0.4 0.07659 0.56769 -0.4 0.05408 0.56087 -0.4 0.03333 0.54978 -0.4 0.01515 0.53485 -0.4 0.00022 0.51667 -0.4 -0.01087 0.49592 -0.4 -0.01769 0.47341 -0.4 -0.02 0.45 -0.4 -0.01769 0.42659 -0.4 -0.01087 0.40408 -0.4 0.00022 0.38333 -0.4 0.01515 0.36515 -0.4 0.03333 0.35022 -0.4 0.05408 0.33913 -0.4 0.07659 0.33231 -0.4 0.1 0.33 -0.4 0.12341 0.33231 -0.4 0.14592 0.33913 -0.4 0.16667 0.35022 -0.4 0.18485 0.36515 -0.4 0.19978 0.38333 -0.4 0.21087 0.40408 -0.4 0.21769 0.42659</float_array>
+        <technique_common><accessor source="#Motor-geom-pos-arr" count="64" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Motor-geom-nor"><float_array id="Motor-geom-nor-arr" count="102">0 0.99518 0.09802 0 0.95694 0.29028 0 0.88192 0.4714 0 0.77301 0.63439 0 0.63439 0.77301 0 0.4714 0.88192 0 0.29028 0.95694 0 0.09802 0.99518 0 -0.09802 0.99518 0 -0.29028 0.95694 0 -0.4714 0.88192 0 -0.63439 0.77301 0 -0.77301 0.63439 0 -0.88192 0.4714 0 -0.95694 0.29028 0 -0.99518 0.09802 0 -0.99518 -0.09802 0 -0.95694 -0.29028 0 -0.88192 -0.4714 0 -0.77301 -0.63439 0 -0.63439 -0.77301 0 -0.4714 -0.88192 0 -0.29028 -0.95694 0 -0.09802 -0.99518 0 0.09802 -0.99518 0 0.29028 -0.95694 0 0.4714 -0.88192 0 0.63439 -0.77301 0 0.77301 -0.63439 0 0.88192 -0.4714 0 0.95694 -0.29028 0 0.99518 -0.09802 -1 -0 0 1 0 0</float_array>
+        <technique_common><accessor source="#Motor-geom-nor-arr" count="34" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Motor-geom-vtx"><input semantic="POSITION" source="#Motor-geom-pos"/></vertices>
+      <polylist material="preto" count="34">
+        <input semantic="VERTEX" source="#Motor-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Motor-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 32 32</vcount>
+        <p>0 0 1 0 33 0 32 0 1 1 2 1 34 1 33 1 2 2 3 2 35 2 34 2 3 3 4 3 36 3 35 3 4 4 5 4 37 4 36 4 5 5 6 5 38 5 37 5 6 6 7 6 39 6 38 6 7 7 8 7 40 7 39 7 8 8 9 8 41 8 40 8 9 9 10 9 42 9 41 9 10 10 11 10 43 10 42 10 11 11 12 11 44 11 43 11 12 12 13 12 45 12 44 12 13 13 14 13 46 13 45 13 14 14 15 14 47 14 46 14 15 15 16 15 48 15 47 15 16 16 17 16 49 16 48 16 17 17 18 17 50 17 49 17 18 18 19 18 51 18 50 18 19 19 20 19 52 19 51 19 20 20 21 20 53 20 52 20 21 21 22 21 54 21 53 21 22 22 23 22 55 22 54 22 23 23 24 23 56 23 55 23 24 24 25 24 57 24 56 24 25 25 26 25 58 25 57 25 26 26 27 26 59 26 58 26 27 27 28 27 60 27 59 27 28 28 29 28 61 28 60 28 29 29 30 29 62 29 61 29 30 30 31 30 63 30 62 30 31 31 0 31 32 31 63 31 31 32 30 32 29 32 28 32 27 32 26 32 25 32 24 32 23 32 22 32 21 32 20 32 19 32 18 32 17 32 16 32 15 32 14 32 13 32 12 32 11 32 10 32 9 32 8 32 7 32 6 32 5 32 4 32 3 32 2 32 1 32 0 32 32 33 33 33 34 33 35 33 36 33 37 33 38 33 39 33 40 33 41 33 42 33 43 33 44 33 45 33 46 33 47 33 48 33 49 33 50 33 51 33 52 33 53 33 54 33 55 33 56 33 57 33 58 33 59 33 60 33 61 33 62 33 63 33</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Protecao_Correia-geom" name="Protecao_Correia"><mesh>
+      <source id="Protecao_Correia-geom-pos"><float_array id="Protecao_Correia-geom-pos-arr" count="24">-0.81 -0.2 0.65 -0.81 -0.2 1.35 -0.81 0.2 0.65 -0.81 0.2 1.35 -0.77 -0.2 0.65 -0.77 -0.2 1.35 -0.77 0.2 0.65 -0.77 0.2 1.35</float_array>
+        <technique_common><accessor source="#Protecao_Correia-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Protecao_Correia-geom-nor"><float_array id="Protecao_Correia-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Protecao_Correia-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Protecao_Correia-geom-vtx"><input semantic="POSITION" source="#Protecao_Correia-geom-pos"/></vertices>
+      <polylist material="verde" count="6">
+        <input semantic="VERTEX" source="#Protecao_Correia-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Protecao_Correia-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Caixa_Eletrica-geom" name="Caixa_Eletrica"><mesh>
+      <source id="Caixa_Eletrica-geom-pos"><float_array id="Caixa_Eletrica-geom-pos-arr" count="24">-0.675 -0.24 0.45 -0.675 -0.24 0.75 -0.675 -0.22 0.45 -0.675 -0.22 0.75 -0.425 -0.24 0.45 -0.425 -0.24 0.75 -0.425 -0.22 0.45 -0.425 -0.22 0.75</float_array>
+        <technique_common><accessor source="#Caixa_Eletrica-geom-pos-arr" count="8" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Caixa_Eletrica-geom-nor"><float_array id="Caixa_Eletrica-geom-nor-arr" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 -1 0 0 1</float_array>
+        <technique_common><accessor source="#Caixa_Eletrica-geom-nor-arr" count="6" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Caixa_Eletrica-geom-vtx"><input semantic="POSITION" source="#Caixa_Eletrica-geom-pos"/></vertices>
+      <polylist material="cinza" count="6">
+        <input semantic="VERTEX" source="#Caixa_Eletrica-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Caixa_Eletrica-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4</vcount>
+        <p>0 0 1 0 3 0 2 0 4 1 6 1 7 1 5 1 0 2 4 2 5 2 1 2 2 3 3 3 7 3 6 3 0 4 2 4 6 4 4 4 1 5 5 5 7 5 3 5</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Botao_Emergencia-geom" name="Botao_Emergencia"><mesh>
+      <source id="Botao_Emergencia-geom-pos"><float_array id="Botao_Emergencia-geom-pos-arr" count="192">-0.55 -0.27 0.71 -0.54415 -0.27 0.70942 -0.53852 -0.27 0.70772 -0.53333 -0.27 0.70494 -0.52879 -0.27 0.70121 -0.52506 -0.27 0.69667 -0.52228 -0.27 0.69148 -0.52058 -0.27 0.68585 -0.52 -0.27 0.68 -0.52058 -0.27 0.67415 -0.52228 -0.27 0.66852 -0.52506 -0.27 0.66333 -0.52879 -0.27 0.65879 -0.53333 -0.27 0.65506 -0.53852 -0.27 0.65228 -0.54415 -0.27 0.65058 -0.55 -0.27 0.65 -0.55585 -0.27 0.65058 -0.56148 -0.27 0.65228 -0.56667 -0.27 0.65506 -0.57121 -0.27 0.65879 -0.57494 -0.27 0.66333 -0.57772 -0.27 0.66852 -0.57942 -0.27 0.67415 -0.58 -0.27 0.68 -0.57942 -0.27 0.68585 -0.57772 -0.27 0.69148 -0.57494 -0.27 0.69667 -0.57121 -0.27 0.70121 -0.56667 -0.27 0.70494 -0.56148 -0.27 0.70772 -0.55585 -0.27 0.70942 -0.55 -0.24 0.71 -0.54415 -0.24 0.70942 -0.53852 -0.24 0.70772 -0.53333 -0.24 0.70494 -0.52879 -0.24 0.70121 -0.52506 -0.24 0.69667 -0.52228 -0.24 0.69148 -0.52058 -0.24 0.68585 -0.52 -0.24 0.68 -0.52058 -0.24 0.67415 -0.52228 -0.24 0.66852 -0.52506 -0.24 0.66333 -0.52879 -0.24 0.65879 -0.53333 -0.24 0.65506 -0.53852 -0.24 0.65228 -0.54415 -0.24 0.65058 -0.55 -0.24 0.65 -0.55585 -0.24 0.65058 -0.56148 -0.24 0.65228 -0.56667 -0.24 0.65506 -0.57121 -0.24 0.65879 -0.57494 -0.24 0.66333 -0.57772 -0.24 0.66852 -0.57942 -0.24 0.67415 -0.58 -0.24 0.68 -0.57942 -0.24 0.68585 -0.57772 -0.24 0.69148 -0.57494 -0.24 0.69667 -0.57121 -0.24 0.70121 -0.56667 -0.24 0.70494 -0.56148 -0.24 0.70772 -0.55585 -0.24 0.70942</float_array>
+        <technique_common><accessor source="#Botao_Emergencia-geom-pos-arr" count="64" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Botao_Emergencia-geom-nor"><float_array id="Botao_Emergencia-geom-nor-arr" count="102">0.09802 0 0.99518 0.29028 0 0.95694 0.4714 0 0.88192 0.63439 0 0.77301 0.77301 0 0.63439 0.88192 0 0.4714 0.95694 0 0.29028 0.99518 0 0.09802 0.99518 0 -0.09802 0.95694 0 -0.29028 0.88192 0 -0.4714 0.77301 0 -0.63439 0.63439 0 -0.77301 0.4714 0 -0.88192 0.29028 0 -0.95694 0.09802 0 -0.99518 -0.09802 0 -0.99518 -0.29028 0 -0.95694 -0.4714 0 -0.88192 -0.63439 0 -0.77301 -0.77301 0 -0.63439 -0.88192 0 -0.4714 -0.95694 0 -0.29028 -0.99518 0 -0.09802 -0.99518 0 0.09802 -0.95694 0 0.29028 -0.88192 0 0.4714 -0.77301 0 0.63439 -0.63439 0 0.77301 -0.4714 0 0.88192 -0.29028 0 0.95694 -0.09802 0 0.99518 0 -1 -0 0 1 0</float_array>
+        <technique_common><accessor source="#Botao_Emergencia-geom-nor-arr" count="34" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Botao_Emergencia-geom-vtx"><input semantic="POSITION" source="#Botao_Emergencia-geom-pos"/></vertices>
+      <polylist material="laranja" count="34">
+        <input semantic="VERTEX" source="#Botao_Emergencia-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Botao_Emergencia-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 32 32</vcount>
+        <p>0 0 1 0 33 0 32 0 1 1 2 1 34 1 33 1 2 2 3 2 35 2 34 2 3 3 4 3 36 3 35 3 4 4 5 4 37 4 36 4 5 5 6 5 38 5 37 5 6 6 7 6 39 6 38 6 7 7 8 7 40 7 39 7 8 8 9 8 41 8 40 8 9 9 10 9 42 9 41 9 10 10 11 10 43 10 42 10 11 11 12 11 44 11 43 11 12 12 13 12 45 12 44 12 13 13 14 13 46 13 45 13 14 14 15 14 47 14 46 14 15 15 16 15 48 15 47 15 16 16 17 16 49 16 48 16 17 17 18 17 50 17 49 17 18 18 19 18 51 18 50 18 19 19 20 19 52 19 51 19 20 20 21 20 53 20 52 20 21 21 22 21 54 21 53 21 22 22 23 22 55 22 54 22 23 23 24 23 56 23 55 23 24 24 25 24 57 24 56 24 25 25 26 25 58 25 57 25 26 26 27 26 59 26 58 26 27 27 28 27 60 27 59 27 28 28 29 28 61 28 60 28 29 29 30 29 62 29 61 29 30 30 31 30 63 30 62 30 31 31 0 31 32 31 63 31 31 32 30 32 29 32 28 32 27 32 26 32 25 32 24 32 23 32 22 32 21 32 20 32 19 32 18 32 17 32 16 32 15 32 14 32 13 32 12 32 11 32 10 32 9 32 8 32 7 32 6 32 5 32 4 32 3 32 2 32 1 32 0 32 32 33 33 33 34 33 35 33 36 33 37 33 38 33 39 33 40 33 41 33 42 33 43 33 44 33 45 33 46 33 47 33 48 33 49 33 50 33 51 33 52 33 53 33 54 33 55 33 56 33 57 33 58 33 59 33 60 33 61 33 62 33 63 33</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Botao_Liga-geom" name="Botao_Liga"><mesh>
+      <source id="Botao_Liga-geom-pos"><float_array id="Botao_Liga-geom-pos-arr" count="96">-0.6 -0.26 0.575 -0.59426 -0.26 0.57386 -0.58939 -0.26 0.57061 -0.58614 -0.26 0.56574 -0.585 -0.26 0.56 -0.58614 -0.26 0.55426 -0.58939 -0.26 0.54939 -0.59426 -0.26 0.54614 -0.6 -0.26 0.545 -0.60574 -0.26 0.54614 -0.61061 -0.26 0.54939 -0.61386 -0.26 0.55426 -0.615 -0.26 0.56 -0.61386 -0.26 0.56574 -0.61061 -0.26 0.57061 -0.60574 -0.26 0.57386 -0.6 -0.24 0.575 -0.59426 -0.24 0.57386 -0.58939 -0.24 0.57061 -0.58614 -0.24 0.56574 -0.585 -0.24 0.56 -0.58614 -0.24 0.55426 -0.58939 -0.24 0.54939 -0.59426 -0.24 0.54614 -0.6 -0.24 0.545 -0.60574 -0.24 0.54614 -0.61061 -0.24 0.54939 -0.61386 -0.24 0.55426 -0.615 -0.24 0.56 -0.61386 -0.24 0.56574 -0.61061 -0.24 0.57061 -0.60574 -0.24 0.57386</float_array>
+        <technique_common><accessor source="#Botao_Liga-geom-pos-arr" count="32" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Botao_Liga-geom-nor"><float_array id="Botao_Liga-geom-nor-arr" count="54">0.19509 0 0.98079 0.55557 0 0.83147 0.83147 0 0.55557 0.98079 0 0.19509 0.98079 0 -0.19509 0.83147 0 -0.55557 0.55557 0 -0.83147 0.19509 0 -0.98079 -0.19509 0 -0.98079 -0.55557 0 -0.83147 -0.83147 0 -0.55557 -0.98079 0 -0.19509 -0.98079 0 0.19509 -0.83147 0 0.55557 -0.55557 0 0.83147 -0.19509 0 0.98079 0 -1 0 0 1 0</float_array>
+        <technique_common><accessor source="#Botao_Liga-geom-nor-arr" count="18" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Botao_Liga-geom-vtx"><input semantic="POSITION" source="#Botao_Liga-geom-pos"/></vertices>
+      <polylist material="verde" count="18">
+        <input semantic="VERTEX" source="#Botao_Liga-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Botao_Liga-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 16 16</vcount>
+        <p>0 0 1 0 17 0 16 0 1 1 2 1 18 1 17 1 2 2 3 2 19 2 18 2 3 3 4 3 20 3 19 3 4 4 5 4 21 4 20 4 5 5 6 5 22 5 21 5 6 6 7 6 23 6 22 6 7 7 8 7 24 7 23 7 8 8 9 8 25 8 24 8 9 9 10 9 26 9 25 9 10 10 11 10 27 10 26 10 11 11 12 11 28 11 27 11 12 12 13 12 29 12 28 12 13 13 14 13 30 13 29 13 14 14 15 14 31 14 30 14 15 15 0 15 16 15 31 15 15 16 14 16 13 16 12 16 11 16 10 16 9 16 8 16 7 16 6 16 5 16 4 16 3 16 2 16 1 16 0 16 16 17 17 17 18 17 19 17 20 17 21 17 22 17 23 17 24 17 25 17 26 17 27 17 28 17 29 17 30 17 31 17</p>
+      </polylist>
+    </mesh></geometry>
+    <geometry id="Botao_Desliga-geom" name="Botao_Desliga"><mesh>
+      <source id="Botao_Desliga-geom-pos"><float_array id="Botao_Desliga-geom-pos-arr" count="96">-0.5 -0.26 0.575 -0.49426 -0.26 0.57386 -0.48939 -0.26 0.57061 -0.48614 -0.26 0.56574 -0.485 -0.26 0.56 -0.48614 -0.26 0.55426 -0.48939 -0.26 0.54939 -0.49426 -0.26 0.54614 -0.5 -0.26 0.545 -0.50574 -0.26 0.54614 -0.51061 -0.26 0.54939 -0.51386 -0.26 0.55426 -0.515 -0.26 0.56 -0.51386 -0.26 0.56574 -0.51061 -0.26 0.57061 -0.50574 -0.26 0.57386 -0.5 -0.24 0.575 -0.49426 -0.24 0.57386 -0.48939 -0.24 0.57061 -0.48614 -0.24 0.56574 -0.485 -0.24 0.56 -0.48614 -0.24 0.55426 -0.48939 -0.24 0.54939 -0.49426 -0.24 0.54614 -0.5 -0.24 0.545 -0.50574 -0.24 0.54614 -0.51061 -0.24 0.54939 -0.51386 -0.24 0.55426 -0.515 -0.24 0.56 -0.51386 -0.24 0.56574 -0.51061 -0.24 0.57061 -0.50574 -0.24 0.57386</float_array>
+        <technique_common><accessor source="#Botao_Desliga-geom-pos-arr" count="32" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <source id="Botao_Desliga-geom-nor"><float_array id="Botao_Desliga-geom-nor-arr" count="54">0.19509 0 0.98079 0.55557 0 0.83147 0.83147 0 0.55557 0.98079 0 0.19509 0.98079 0 -0.19509 0.83147 0 -0.55557 0.55557 0 -0.83147 0.19509 0 -0.98079 -0.19509 0 -0.98079 -0.55557 0 -0.83147 -0.83147 0 -0.55557 -0.98079 0 -0.19509 -0.98079 0 0.19509 -0.83147 0 0.55557 -0.55557 0 0.83147 -0.19509 0 0.98079 0 -1 0 0 1 0</float_array>
+        <technique_common><accessor source="#Botao_Desliga-geom-nor-arr" count="18" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source>
+      <vertices id="Botao_Desliga-geom-vtx"><input semantic="POSITION" source="#Botao_Desliga-geom-pos"/></vertices>
+      <polylist material="preto" count="18">
+        <input semantic="VERTEX" source="#Botao_Desliga-geom-vtx" offset="0"/>
+        <input semantic="NORMAL" source="#Botao_Desliga-geom-nor" offset="1"/>
+        <vcount>4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 16 16</vcount>
+        <p>0 0 1 0 17 0 16 0 1 1 2 1 18 1 17 1 2 2 3 2 19 2 18 2 3 3 4 3 20 3 19 3 4 4 5 4 21 4 20 4 5 5 6 5 22 5 21 5 6 6 7 6 23 6 22 6 7 7 8 7 24 7 23 7 8 8 9 8 25 8 24 8 9 9 10 9 26 9 25 9 10 10 11 10 27 10 26 10 11 11 12 11 28 11 27 11 12 12 13 12 29 12 28 12 13 13 14 13 30 13 29 13 14 14 15 14 31 14 30 14 15 15 0 15 16 15 31 15 15 16 14 16 13 16 12 16 11 16 10 16 9 16 8 16 7 16 6 16 5 16 4 16 3 16 2 16 1 16 0 16 16 17 17 17 18 17 19 17 20 17 21 17 22 17 23 17 24 17 25 17 26 17 27 17 28 17 29 17 30 17 31 17</p>
+      </polylist>
+    </mesh></geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Cena" name="Torno_Mecanico">
+      <node id="Torno_Mecanico" name="Torno_Mecanico">
+        <node id="Gabinete_Esquerdo" name="Gabinete_Esquerdo">
+          <instance_geometry url="#Gabinete_Esquerdo-geom"><bind_material><technique_common>
+            <instance_material symbol="verde" target="#verde-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Gabinete_Direito" name="Gabinete_Direito">
+          <instance_geometry url="#Gabinete_Direito-geom"><bind_material><technique_common>
+            <instance_material symbol="verde" target="#verde-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Bandeja_Cavacos" name="Bandeja_Cavacos">
+          <instance_geometry url="#Bandeja_Cavacos-geom"><bind_material><technique_common>
+            <instance_material symbol="cinza" target="#cinza-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Barramento" name="Barramento">
+          <instance_geometry url="#Barramento-geom"><bind_material><technique_common>
+            <instance_material symbol="cinza" target="#cinza-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Guia_Frontal" name="Guia_Frontal">
+          <instance_geometry url="#Guia_Frontal-geom"><bind_material><technique_common>
+            <instance_material symbol="aco" target="#aco-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Guia_Traseira" name="Guia_Traseira">
+          <instance_geometry url="#Guia_Traseira-geom"><bind_material><technique_common>
+            <instance_material symbol="aco" target="#aco-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Cabecote_Fixo" name="Cabecote_Fixo">
+          <instance_geometry url="#Cabecote_Fixo-geom"><bind_material><technique_common>
+            <instance_material symbol="verde" target="#verde-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Painel_Cambio" name="Painel_Cambio">
+          <instance_geometry url="#Painel_Cambio-geom"><bind_material><technique_common>
+            <instance_material symbol="cinza" target="#cinza-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Alavanca_Cambio_1" name="Alavanca_Cambio_1">
+          <instance_geometry url="#Alavanca_Cambio_1-geom"><bind_material><technique_common>
+            <instance_material symbol="preto" target="#preto-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Pomo_Cambio_1" name="Pomo_Cambio_1">
+          <instance_geometry url="#Pomo_Cambio_1-geom"><bind_material><technique_common>
+            <instance_material symbol="laranja" target="#laranja-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Alavanca_Cambio_2" name="Alavanca_Cambio_2">
+          <instance_geometry url="#Alavanca_Cambio_2-geom"><bind_material><technique_common>
+            <instance_material symbol="preto" target="#preto-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Pomo_Cambio_2" name="Pomo_Cambio_2">
+          <instance_geometry url="#Pomo_Cambio_2-geom"><bind_material><technique_common>
+            <instance_material symbol="laranja" target="#laranja-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Alavanca_Cambio_3" name="Alavanca_Cambio_3">
+          <instance_geometry url="#Alavanca_Cambio_3-geom"><bind_material><technique_common>
+            <instance_material symbol="preto" target="#preto-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Pomo_Cambio_3" name="Pomo_Cambio_3">
+          <instance_geometry url="#Pomo_Cambio_3-geom"><bind_material><technique_common>
+            <instance_material symbol="laranja" target="#laranja-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Eixo_Arvore" name="Eixo_Arvore">
+          <instance_geometry url="#Eixo_Arvore-geom"><bind_material><technique_common>
+            <instance_material symbol="aco" target="#aco-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Placa" name="Placa">
+          <instance_geometry url="#Placa-geom"><bind_material><technique_common>
+            <instance_material symbol="aco" target="#aco-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Castanha_1" name="Castanha_1">
+          <instance_geometry url="#Castanha_1-geom"><bind_material><technique_common>
+            <instance_material symbol="cinza" target="#cinza-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Castanha_2" name="Castanha_2">
+          <instance_geometry url="#Castanha_2-geom"><bind_material><technique_common>
+            <instance_material symbol="cinza" target="#cinza-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Castanha_3" name="Castanha_3">
+          <instance_geometry url="#Castanha_3-geom"><bind_material><technique_common>
+            <instance_material symbol="cinza" target="#cinza-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Peca_Trabalho" name="Peca_Trabalho">
+          <instance_geometry url="#Peca_Trabalho-geom"><bind_material><technique_common>
+            <instance_material symbol="latao" target="#latao-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Base_Cabecote_Movel" name="Base_Cabecote_Movel">
+          <instance_geometry url="#Base_Cabecote_Movel-geom"><bind_material><technique_common>
+            <instance_material symbol="cinza" target="#cinza-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Cabecote_Movel" name="Cabecote_Movel">
+          <instance_geometry url="#Cabecote_Movel-geom"><bind_material><technique_common>
+            <instance_material symbol="verde" target="#verde-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Mangote" name="Mangote">
+          <instance_geometry url="#Mangote-geom"><bind_material><technique_common>
+            <instance_material symbol="aco" target="#aco-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Contraponta" name="Contraponta">
+          <instance_geometry url="#Contraponta-geom"><bind_material><technique_common>
+            <instance_material symbol="aco" target="#aco-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Volante_Cabecote_Movel" name="Volante_Cabecote_Movel">
+          <instance_geometry url="#Volante_Cabecote_Movel-geom"><bind_material><technique_common>
+            <instance_material symbol="aco" target="#aco-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Manipulo_Cabecote_Movel" name="Manipulo_Cabecote_Movel">
+          <instance_geometry url="#Manipulo_Cabecote_Movel-geom"><bind_material><technique_common>
+            <instance_material symbol="preto" target="#preto-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Carro_Longitudinal" name="Carro_Longitudinal">
+          <instance_geometry url="#Carro_Longitudinal-geom"><bind_material><technique_common>
+            <instance_material symbol="cinza" target="#cinza-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Avental" name="Avental">
+          <instance_geometry url="#Avental-geom"><bind_material><technique_common>
+            <instance_material symbol="verde" target="#verde-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Volante_Avental" name="Volante_Avental">
+          <instance_geometry url="#Volante_Avental-geom"><bind_material><technique_common>
+            <instance_material symbol="aco" target="#aco-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Manipulo_Avental" name="Manipulo_Avental">
+          <instance_geometry url="#Manipulo_Avental-geom"><bind_material><technique_common>
+            <instance_material symbol="preto" target="#preto-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Carro_Transversal" name="Carro_Transversal">
+          <instance_geometry url="#Carro_Transversal-geom"><bind_material><technique_common>
+            <instance_material symbol="cinza" target="#cinza-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Carro_Superior" name="Carro_Superior">
+          <instance_geometry url="#Carro_Superior-geom"><bind_material><technique_common>
+            <instance_material symbol="cinza" target="#cinza-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Porta_Ferramenta" name="Porta_Ferramenta">
+          <instance_geometry url="#Porta_Ferramenta-geom"><bind_material><technique_common>
+            <instance_material symbol="aco" target="#aco-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Ferramenta_Corte" name="Ferramenta_Corte">
+          <instance_geometry url="#Ferramenta_Corte-geom"><bind_material><technique_common>
+            <instance_material symbol="preto" target="#preto-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Volante_Transversal" name="Volante_Transversal">
+          <instance_geometry url="#Volante_Transversal-geom"><bind_material><technique_common>
+            <instance_material symbol="aco" target="#aco-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Fuso" name="Fuso">
+          <instance_geometry url="#Fuso-geom"><bind_material><technique_common>
+            <instance_material symbol="aco" target="#aco-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Vara" name="Vara">
+          <instance_geometry url="#Vara-geom"><bind_material><technique_common>
+            <instance_material symbol="aco" target="#aco-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Motor" name="Motor">
+          <instance_geometry url="#Motor-geom"><bind_material><technique_common>
+            <instance_material symbol="preto" target="#preto-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Protecao_Correia" name="Protecao_Correia">
+          <instance_geometry url="#Protecao_Correia-geom"><bind_material><technique_common>
+            <instance_material symbol="verde" target="#verde-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Caixa_Eletrica" name="Caixa_Eletrica">
+          <instance_geometry url="#Caixa_Eletrica-geom"><bind_material><technique_common>
+            <instance_material symbol="cinza" target="#cinza-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Botao_Emergencia" name="Botao_Emergencia">
+          <instance_geometry url="#Botao_Emergencia-geom"><bind_material><technique_common>
+            <instance_material symbol="laranja" target="#laranja-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Botao_Liga" name="Botao_Liga">
+          <instance_geometry url="#Botao_Liga-geom"><bind_material><technique_common>
+            <instance_material symbol="verde" target="#verde-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+        <node id="Botao_Desliga" name="Botao_Desliga">
+          <instance_geometry url="#Botao_Desliga-geom"><bind_material><technique_common>
+            <instance_material symbol="preto" target="#preto-mat"/>
+          </technique_common></bind_material></instance_geometry>
+        </node>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene><instance_visual_scene url="#Cena"/></scene>
+</COLLADA>
