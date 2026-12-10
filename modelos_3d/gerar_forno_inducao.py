@@ -1,6 +1,8 @@
 """Gera um modelo 3D de um forno de indução com 2 cadinhos de 700 kg (COLLADA .dae).
 
-Uso:  python3 gerar_forno_inducao.py  -> cria forno_inducao_2x700kg.dae nesta pasta.
+Uso:  python3 gerar_forno_inducao.py  -> cria nesta pasta:
+        forno_inducao_2x700kg.dae          (fornos elevados, com mezanino)
+        forno_inducao_2x700kg_tablado.dae  (fornos baixos, tablado a meia altura do cadinho)
 
 Unidades em metros, eixo Z para cima, sem dependências externas.
 
@@ -366,19 +368,52 @@ def corrimao(g, nome, a, b, z_piso, altura=1.10, passo=1.5):
          0.10, 0.015, (0, 0, 1))
 
 
-def montar():
+# Variantes da instalação:
+#   mezanino: fornos elevados (eixo a 2,30 m), plataforma a 2,25 m no nível do topo do forno.
+#   tablado:  fornos baixos (eixo a 1,60 m), tablado a 0,95 m = metade da altura do cadinho;
+#             os cilindros de basculamento ficam num fosso no piso.
+VARIANTES = {
+    "mezanino": dict(arquivo="forno_inducao_2x700kg.dae", z_pivo=2.30, z_deck=2.25, x_deck=-1.00,
+                     z_pino=0.12, fosso=False, degraus=12, z_coletor=1.70, z_panela=1.37),
+    "tablado":  dict(arquivo="forno_inducao_2x700kg_tablado.dae", z_pivo=1.60, z_deck=0.95, x_deck=-1.35,
+                     z_pino=-0.58, fosso=True, degraus=5, z_coletor=0.62, z_panela=1.07),
+}
+
+
+def montar(variante="mezanino"):
+    cfg = VARIANTES[variante]
+    _ids.clear()
     raiz = Grupo("Forno_Inducao_2x700kg")
     ANG_B = 25.0
-    PIVO_A, PIVO_B = (0.75, -1.40, 2.30), (0.75, 1.40, 2.30)
+    ZP = cfg["z_pivo"]
+    PIVO_A, PIVO_B = (0.75, -1.40, ZP), (0.75, 1.40, ZP)
     MA, MB = matriz_basculamento(PIVO_A, 0.0), matriz_basculamento(PIVO_B, ANG_B)
     forno(raiz, "Forno_A_700kg", MA, tampa_aberta=False)
     forno(raiz, "Forno_B_700kg", MB, tampa_aberta=True, metal_visivel=True)
 
     g = raiz.grupo("Instalacao")
-    Z_DECK = 2.25
+    Z_DECK, XD = cfg["z_deck"], cfg["x_deck"]
 
     # Piso
-    caixa_lim(g, "Piso_Concreto", "concreto", -6.0, 4.0, -6.5, 6.5, -0.10, 0.0)
+    if not cfg["fosso"]:
+        caixa_lim(g, "Piso_Concreto", "concreto", -6.0, 4.0, -6.5, 6.5, -0.10, 0.0)
+    else:
+        # Piso com dois fossos (um por forno) para os cilindros hidráulicos
+        fx0, fx1, zf = -1.55, 0.0, cfg["z_pino"] - 0.12
+        fossos = [(-2.15, -0.65), (0.65, 2.15)]
+        caixa_lim(g, "Piso_Concreto", "concreto", -6.0, fx0, -6.5, 6.5, -0.10, 0.0)
+        caixa_lim(g, "Piso_Concreto", "concreto", fx1, 4.0, -6.5, 6.5, -0.10, 0.0)
+        for y0, y1 in ((-6.5, -2.15), (-0.65, 0.65), (2.15, 6.5)):
+            caixa_lim(g, "Piso_Concreto", "concreto", fx0, fx1, y0, y1, -0.10, 0.0)
+        for y0, y1 in fossos:
+            caixa_lim(g, "Fosso_Fundo", "concreto", fx0, fx1, y0, y1, zf - 0.10, zf)
+            caixa_lim(g, "Fosso_Parede", "concreto", fx0, fx0 + 0.10, y0, y1, zf, 0.0)
+            caixa_lim(g, "Fosso_Parede", "concreto", fx1 - 0.10, fx1, y0, y1, zf, 0.0)
+            caixa_lim(g, "Fosso_Parede", "concreto", fx0 + 0.10, fx1 - 0.10, y0, y0 + 0.10, zf, 0.0)
+            caixa_lim(g, "Fosso_Parede", "concreto", fx0 + 0.10, fx1 - 0.10, y1 - 0.10, y1, zf, 0.0)
+            for a0, a1, b0, b1 in ((fx0 - 0.08, fx1 + 0.08, y0 - 0.08, y0), (fx0 - 0.08, fx1 + 0.08, y1, y1 + 0.08),
+                                   (fx1, fx1 + 0.08, y0, y1)):
+                caixa_lim(g, "Faixa_Fosso", "amarelo", a0, a1, b0, b1, 0.0, 0.005)
     for x0, x1, y0, y1 in ((0.55, 3.6, -2.7, -2.62), (0.55, 3.6, 2.62, 2.7),
                            (3.52, 3.6, -2.7, 2.7), (0.55, 0.63, -2.7, 2.7)):
         caixa_lim(g, "Faixa_Seguranca", "amarelo", x0, x1, y0, y1, 0.0, 0.005)
@@ -394,8 +429,8 @@ def montar():
     # Cilindros hidráulicos de basculamento (2 por forno)
     for nomef, M, py in (("A", MA, PIVO_A[1]), ("B", MB, PIVO_B[1])):
         for s in (-1, 1):
-            F = (-1.30, py + s * 0.45, 0.12)
-            caixa(g, f"Base_Cilindro_{nomef}", "cinza_escuro", (F[0], F[1], 0.06), (0.22, 0.16, 0.12))
+            F = (-1.30, py + s * 0.45, cfg["z_pino"])
+            caixa(g, f"Base_Cilindro_{nomef}", "cinza_escuro", (F[0], F[1], F[2] - 0.06), (0.22, 0.16, 0.12))
             alvo = aplicar(M, (PONTO_CILINDRO[0], s * PONTO_CILINDRO[1], PONTO_CILINDRO[2]))
             d = norma(sub(alvo, F))
             meio = soma(F, mul(d, 0.70))
@@ -404,14 +439,14 @@ def montar():
 
     # Plataforma de operação (com aberturas para os fornos)
     zp0 = Z_DECK - 0.05
-    regioes = [(-3.0, -1.0, -3.2, 3.2), (-1.0, 0.35, -0.6, 0.6),
-               (-1.0, 0.35, -3.2, -2.2), (-1.0, 0.35, 2.2, 3.2)]
+    regioes = [(-3.0, XD, -3.2, 3.2), (XD, 0.35, -0.6, 0.6),
+               (XD, 0.35, -3.2, -2.2), (XD, 0.35, 2.2, 3.2)]
     for x0, x1, y0, y1 in regioes:
         caixa_lim(g, "Piso_Grade", "grade", x0, x1, y0, y1, zp0, Z_DECK)
         for (a, b) in (((x0, y0), (x1, y0)), ((x0, y1), (x1, y1)), ((x0, y0), (x0, y1)), ((x1, y0), (x1, y1))):
             viga(g, "Viga_Plataforma", "azul", (a[0], a[1], zp0 - 0.075), (b[0], b[1], zp0 - 0.075),
                  0.15, 0.08, (0, 0, 1))
-    for x in (-3.0, -1.0, 0.35):
+    for x in (-3.0, XD, 0.35):
         for y in (-3.2, -2.2, -0.6, 0.6, 2.2, 3.2):
             caixa_lim(g, "Coluna_Plataforma", "azul", x - 0.06, x + 0.06, y - 0.06, y + 0.06, 0.0, zp0 - 0.15)
 
@@ -422,8 +457,8 @@ def montar():
     corrimao(g, "Guarda_Corpo_Frente_Centro", (0.35, -0.6), (0.35, 0.6), Z_DECK)
     corrimao(g, "Guarda_Corpo_Frente_B", (0.35, 2.2), (0.35, 3.2), Z_DECK)
 
-    # Escada de acesso (12 espelhos de 0,1875 m)
-    degraus, piso_d = 12, 0.235
+    # Escada de acesso (espelhos de ~0,19 m)
+    degraus, piso_d = cfg["degraus"], 0.235
     y_fim = -3.2 - degraus * piso_d
     for k in range(1, degraus):
         z = Z_DECK - k * Z_DECK / degraus
@@ -459,7 +494,8 @@ def montar():
             T = aplicar(M, (t[0] - 0.05, t[1], t[2]))
             E = (xf, yp + dy, ze)
             caixa(g, f"Prensa_Cabo_{nomef}", "cinza_escuro", (xf + 0.04, E[1], ze), (0.08, 0.12, 0.12))
-            pts = bezier(T, soma(T, (-0.05, 0, -1.3)), (-2.6, E[1], 0.25), (xf + 0.08, E[1], ze), 40)
+            desce = (-0.05, 0, -1.3) if not cfg["fosso"] else (-0.05, 0, 0.20 - T[2])
+            pts = bezier(T, soma(T, desce), (-2.6, E[1], 0.25), (xf + 0.08, E[1], ze), 40)
             varredura(g, f"Cabo_Refrigerado_{nomef}", "preto", pts, 0.035, seg=12)
 
     # Sistema de resfriamento (dry cooler + bombas + tubulação)
@@ -475,11 +511,12 @@ def montar():
     for y in (4.35, 4.85):
         tronco(g, "Motor_Bomba", "azul", (-3.25, y, 0.32), (-2.95, y, 0.32), 0.12, seg=20)
         tronco(g, "Bomba", "cinza_escuro", (-2.95, y, 0.32), (-2.70, y, 0.32), 0.09, seg=20)
-    caixa(g, "Coletor_Agua", "azul", (-2.2, 0.0, 1.70), (0.20, 0.90, 0.20))
+    zc = cfg["z_coletor"]
+    caixa(g, "Coletor_Agua", "azul", (-2.2, 0.0, zc), (0.20, 0.90, 0.20))
     for x, yb in ((-2.20, 4.35), (-2.40, 4.85)):
-        rota = [(-2.70, yb, 0.32), (x, yb, 0.32), (x, 3.40, 0.32), (x, 0.30, 0.32), (x, 0.30, 1.60)]
-        varredura(g, "Tubulacao_Agua", "azul", polilinha_suave(rota), 0.045, seg=12)
-    rota = [(-2.30, 0.0, 1.70), (-3.40, 0.0, 1.70), (-3.40, 0.0, 2.45), (-4.20, 0.0, 2.45), (-4.20, 0.0, 2.24)]
+        rota = [(-2.70, yb, 0.32), (x, yb, 0.32), (x, 3.40, 0.32), (x, 0.30, 0.32), (x, 0.30, zc - 0.10)]
+        varredura(g, "Tubulacao_Agua", "azul", polilinha_suave(rota, raio=0.08 if cfg["fosso"] else 0.15), 0.045, seg=12)
+    rota = [(-2.30, 0.0, zc), (-3.40, 0.0, zc), (-3.40, 0.0, 2.45), (-4.20, 0.0, 2.45), (-4.20, 0.0, 2.24)]
     varredura(g, "Tubulacao_Paineis", "azul", polilinha_suave(rota), 0.035, seg=12)
 
     # Unidade hidráulica + mangueiras até os cilindros
@@ -489,11 +526,13 @@ def montar():
     tronco(g, "Manometro", "aco", (-3.69, -4.00, 0.55), (-3.66, -4.00, 0.55), 0.05, seg=20)
     for y_cil, xr, ys in ((-1.85, -1.60, -4.00), (0.95, -1.75, -3.90)):
         rota = [(-3.70, ys, 0.08), (xr, ys, 0.08), (xr, y_cil, 0.08), (-1.42, y_cil, 0.08)]
+        if cfg["fosso"]:   # desce pela parede do fosso até a base do cilindro
+            rota[-1:] = [(-1.40, y_cil, 0.08), (-1.40, y_cil, cfg["z_pino"] - 0.06)]
         varredura(g, "Mangueira_Hidraulica", "preto", polilinha_suave(rota), 0.02, seg=8)
 
     # Mesa de comando na plataforma
-    caixa_lim(g, "Mesa_Comando", "painel", -0.60, -0.15, -0.45, 0.45, Z_DECK, 3.05)
-    p0, p1 = (-0.15, 0.0, 3.05), (-0.60, 0.0, 3.22)
+    caixa_lim(g, "Mesa_Comando", "painel", -0.60, -0.15, -0.45, 0.45, Z_DECK, Z_DECK + 0.80)
+    p0, p1 = (-0.15, 0.0, Z_DECK + 0.80), (-0.60, 0.0, Z_DECK + 0.97)
     viga(g, "Painel_Inclinado", "cinza_escuro", p0, p1, 0.90, 0.04, (0, 1, 0))
     u, w, d = base_ortonormal(sub(p1, p0), (0, 1, 0))
     L = math.dist(p0, p1)
@@ -518,19 +557,21 @@ def montar():
     for x in (0.80, 1.60):
         for y in (1.0, 1.8):
             tronco(g, "Roda_Carro", "preto", (x, y - 0.05, 0.16), (x, y + 0.05, 0.16), 0.10, seg=20)
-    PC = (1.20, 1.40)
-    tubo(g, "Panela_Carcaca", "cinza_escuro", (PC[0], PC[1], 0.47), (PC[0], PC[1], 1.37), 0.42, 0.44, fundo=False)
-    tubo(g, "Panela_Refratario", "refratario", (PC[0], PC[1], 0.47), (PC[0], PC[1], 1.37), 0.34, 0.42)
+    PC, ZT = (1.20, 1.40), cfg["z_panela"]       # ZT = borda superior da panela
+    z_metal = ZT - 0.17
+    tubo(g, "Panela_Carcaca", "cinza_escuro", (PC[0], PC[1], 0.47), (PC[0], PC[1], ZT), 0.42, 0.44, fundo=False)
+    tubo(g, "Panela_Refratario", "refratario", (PC[0], PC[1], 0.47), (PC[0], PC[1], ZT), 0.34, 0.42)
     tronco(g, "Panela_Fundo", "refratario", (PC[0], PC[1], 0.47), (PC[0], PC[1], 0.60), 0.34, seg=40)
-    tronco(g, "Panela_Metal", "metal_fundido", (PC[0], PC[1], 1.18), (PC[0], PC[1], 1.20), 0.338, seg=40)
+    tronco(g, "Panela_Metal", "metal_fundido", (PC[0], PC[1], z_metal - 0.02), (PC[0], PC[1], z_metal), 0.338, seg=40)
     for s in (-1, 1):
-        tronco(g, "Munhao_Panela", "aco", (PC[0], PC[1] + s * 0.44, 1.05), (PC[0], PC[1] + s * 0.58, 1.05), 0.07, seg=20)
+        tronco(g, "Munhao_Panela", "aco", (PC[0], PC[1] + s * 0.44, ZT - 0.32), (PC[0], PC[1] + s * 0.58, ZT - 0.32),
+               0.07, seg=20)
         caixa_lim(g, "Suporte_Panela", "azul", PC[0] - 0.06, PC[0] + 0.06,
-                  min(PC[1] + s * 0.48, PC[1] + s * 0.56), max(PC[1] + s * 0.48, PC[1] + s * 0.56), 0.47, 1.02)
+                  min(PC[1] + s * 0.48, PC[1] + s * 0.56), max(PC[1] + s * 0.48, PC[1] + s * 0.56), 0.47, ZT - 0.35)
 
     # Jato de metal: da boca da bica do Forno B até a panela (trajetória parabólica)
     W = aplicar(MB, BOCA_BICA)
-    queda = W[2] - 1.20
+    queda = W[2] - z_metal
     T = math.sqrt(2 * queda / 9.81)
     v = (1.02 - W[0]) / T
     jato = [(W[0] + v * T * i / 20, W[1], W[2] - 4.905 * (T * i / 20) ** 2) for i in range(21)]
@@ -540,7 +581,10 @@ def montar():
 
 # ------------------------------------------------------------------ COLLADA
 def fmt(nums):
-    return " ".join(f"{n:.4f}".rstrip("0").rstrip(".") or "0" for n in nums)
+    def um(n):
+        s = f"{n:.4f}".rstrip("0").rstrip(".")
+        return "0" if s in ("", "-0") else s
+    return " ".join(um(n) for n in nums)
 
 
 def gerar(raiz):
@@ -619,8 +663,10 @@ def contar(g):
 
 
 if __name__ == "__main__":
-    raiz = montar()
-    destino = os.path.join(os.path.dirname(os.path.abspath(__file__)), "forno_inducao_2x700kg.dae")
-    with open(destino, "w", encoding="utf-8") as f:
-        f.write(gerar(raiz))
-    print(f"{contar(raiz)} peças gravadas em {destino}")
+    pasta = os.path.dirname(os.path.abspath(__file__))
+    for nome, cfg in VARIANTES.items():
+        raiz = montar(nome)
+        destino = os.path.join(pasta, cfg["arquivo"])
+        with open(destino, "w", encoding="utf-8") as f:
+            f.write(gerar(raiz))
+        print(f"[{nome}] {contar(raiz)} peças gravadas em {destino}")
